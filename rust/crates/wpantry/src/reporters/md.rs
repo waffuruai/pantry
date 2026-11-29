@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Markdown: the latest scan's findings, area by area as tables, what
 //! couldn't be checked and the update plan; with `--history` the

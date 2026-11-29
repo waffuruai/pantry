@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Which CISA KEV entries name a product Pantry tracks by version: the
 //! (`vendorProject`, `product`) pairs exactly as the catalog spells them.

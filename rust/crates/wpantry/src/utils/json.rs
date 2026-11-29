@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! JSON in and out. In: `serde_json::Value`, parsed with a size cap (and
 //! serde_json's own depth cap of 128), walked by hand with the helpers here.

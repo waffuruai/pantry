@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Self-hosted servers that run as a container, read from the images behind
 //! running containers ([`catalog::IMAGES`]): `metabase/metabase:v0.50.3`

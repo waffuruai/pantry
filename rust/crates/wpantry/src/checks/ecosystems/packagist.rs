@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Packagist ordering, as Composer sorts: each version is normalized by
 //! composer/semver's `VersionParser::normalize` ("v1.2" → "1.2.0.0",

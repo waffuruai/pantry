@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! `go.mod` → `Go`, as osv-scanner reads it: `require` lines (single and
 //! blocks), `replace` applied (a versioned old path only replaces that

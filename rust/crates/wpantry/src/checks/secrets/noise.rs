@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Where betterleaks' generic rules (`generic-*`) are noise, and what the
 //! scan does about it. Provider rules read and report every file. On three

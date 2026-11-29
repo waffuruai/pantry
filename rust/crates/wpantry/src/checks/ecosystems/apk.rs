@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Alpine (and Wolfi, Chainguard) package versions, ordered as apk-tools'
 //! `apk_version_compare` does: digits, an optional letter, `_suffix[N]`

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! What can go wrong, sorted by what the caller does about it: a source that
 //! can't be reached or answers nonsense is reported `unchecked` (never

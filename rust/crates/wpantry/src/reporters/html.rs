@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! The standalone HTML report: one page, offline, the scan's findings, its
 //! scope, the update plan and the history, rendered in the browser from a

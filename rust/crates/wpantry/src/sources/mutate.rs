@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Hostile-input tests for every source's reader (S3): each is served
 //! seeded corruptions of a good answer (bits flipped, cut short, bytes

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Supply-chain checks: the scanned repos' dependencies (read by the
 //! lockfile extractors, asked of OSV directly), install scripts and

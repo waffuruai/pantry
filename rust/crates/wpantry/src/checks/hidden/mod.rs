@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Text in a repo that reads one way to a person and another to a parser
 //! or a model: Unicode bidirectional overrides that reorder what the eye

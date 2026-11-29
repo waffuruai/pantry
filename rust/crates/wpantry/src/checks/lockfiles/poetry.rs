@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! `poetry.lock` (lock-version 1.x and 2.x) → `PyPI`. Every `[[package]]`
 //! counts unless its `[package.source]` is `git`, `directory`, `file` or

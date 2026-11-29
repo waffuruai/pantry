@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! The one shape every report shares: the findings grouped into areas (one
 //! per kind), each area into rows (one per component, or per image or

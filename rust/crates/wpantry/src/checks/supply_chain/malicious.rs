@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Known malicious packages: a package whose name is in the OpenSSF index
 //! ([`crate::sources::malicious_packages`]) has just its reports fetched, to

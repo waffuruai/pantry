@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Linux distros whose advisories aren't in OSV, through their own sources:
 //! dnf's (or yum's) security advisories for Fedora, RHEL, CentOS, Rocky,

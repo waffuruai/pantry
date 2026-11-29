@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Wordfence Intelligence's vulnerability feed (v3, `production`): every
 //! known vulnerability in WordPress core, plugins and themes, keyed by

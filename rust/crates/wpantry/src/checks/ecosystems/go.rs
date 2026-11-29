@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Go module versions, as `golang.org/x/mod/semver.Compare` orders them:
 //! semver with shorthands (v1, v1.2), pseudo-versions as pre-releases,

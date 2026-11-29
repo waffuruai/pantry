@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! wpantry-yara: a YARA rule engine in safe Rust with no dependencies.
 //!

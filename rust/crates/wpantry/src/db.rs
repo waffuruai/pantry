@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! The local cache: one SQLite file per machine, with the schema the CLI
 //! contract fixes (`specs/cli-contract.md#cache-sqlite`), so a cache outlives

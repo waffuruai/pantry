@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Scans at once on one cache: a scheduled scan beside one a person starts,
 //! or a program running several. The built binary runs with a temp HOME and

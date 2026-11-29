@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Conditions end to end: compile a rule, scan some bytes, see whether it hit.
 

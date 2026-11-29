@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! OS updates: macOS Software Update, a Linux distro's advisories by the
 //! source its os-release names, and the OS packages (dpkg, apk, rpm) against

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Is a certificate authority this machine trusts known to be compromised?
 //! (`wpantry fix ca-trust` repairs what it finds.) A trust store fails when openssl can build a path from one of the

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! CVE records by vendor and product, from CIRCL's Vulnerability-Lookup
 //! (`vulnerability.circl.lu`): the CVE Program's records (CVE JSON 5) as

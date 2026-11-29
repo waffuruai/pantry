@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Prebuilt binaries (`.node`, `.wasm`, `.so`, `.dylib`, `.dll`, `.exe`)
 //! with nothing to build them from: committed to the repo's own tree, or

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! YARA: a rule as text. `rules gen` hands its draft here
 //! ([`wpantry_yara::generate::Draft`]); the text is what a person reviews

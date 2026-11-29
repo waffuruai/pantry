@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
 # SPDX-License-Identifier: MIT
 #
 # Build the release binary for one target, reproducibly (specs/01-rust-port.md

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! What we know how to check: each tool's binaries, how to read its version,
 //! and how OSV (and endoflife.date) know it. Data only; `tools` finds them.

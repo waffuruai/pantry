@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! What the encrypted-DNS check on each OS shares: reading a resolver
 //! list, telling a loopback or LAN address from a public one, naming the

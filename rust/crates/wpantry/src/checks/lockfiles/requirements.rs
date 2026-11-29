@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! `requirements*.txt` → `PyPI`. Only exact pins count (`name==version`,
 //! `name===version`, optionally with extras, an environment marker or

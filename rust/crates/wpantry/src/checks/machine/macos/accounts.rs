@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Who can sit down at the Mac: the Guest account, automatic login,
 //! password hints, the screen lock and screen saver, and whether the

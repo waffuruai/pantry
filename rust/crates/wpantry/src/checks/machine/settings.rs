@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! The machine's own security settings: disk encryption, the firewall,
 //! Gatekeeper and SIP, automatic updates, remote access and sharing,

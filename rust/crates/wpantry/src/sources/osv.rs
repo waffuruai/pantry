@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! OSV.dev lookups (F8): one `querybatch` per 1000 (ecosystem, package,
 //! version) answers which advisories apply, with ids and modified times only;

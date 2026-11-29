@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Windows' installed programs: the entries "Installed apps" (Programs and
 //! Features) lists, read from the registry's Uninstall keys with

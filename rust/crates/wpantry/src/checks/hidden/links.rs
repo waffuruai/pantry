@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Links that leak or mislead: exfiltration parameters, dangerous URI
 //! schemes and look-alike domains.

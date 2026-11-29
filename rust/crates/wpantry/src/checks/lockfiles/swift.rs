@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! `Package.resolved` v1–v3 → `SwiftURL`. The package is the repository
 //! URL without its scheme or `.git` (`github.com/apple/swift-nio`), as OSV

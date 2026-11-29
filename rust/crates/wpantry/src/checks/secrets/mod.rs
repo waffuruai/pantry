@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Pantry's secret scanner: betterleaks' rules (pantry-rules' YARA
 //! translation, [`rules`]) run by `wpantry-yara`, with betterleaks' matching

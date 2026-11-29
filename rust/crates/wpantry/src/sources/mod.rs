@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Where wpantry's data comes from: one file per remote API or list, each
 //! cached and refetched only when stale. A source that can't be reached

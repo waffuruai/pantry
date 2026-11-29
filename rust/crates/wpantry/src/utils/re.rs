@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! A small backtracking regular-expression engine, in tree rather than a
 //! crate (the PRD's dependency allowlist), for the patterns the scanner reads

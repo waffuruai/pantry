@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! RubyGems ordering, as `Gem::Version#<=>` sorts (rubygems
 //! `lib/rubygems/version.rb`): a "-" reads as ".pre.", trailing zero

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! `packages.lock.json` (NuGet lock v1 and v2, the latter with central
 //! package management) → `NuGet`: every package of every target framework

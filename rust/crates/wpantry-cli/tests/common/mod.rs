@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! What the contract and advisories suites share: the built binary run with
 //! a temp HOME and cache per test, offline, stdin closed; only its stdout,

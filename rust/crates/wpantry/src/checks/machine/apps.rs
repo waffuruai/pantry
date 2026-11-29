@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! macOS apps and browsers, pending macOS updates, and Docker (the engine
 //! and the images behind running containers).

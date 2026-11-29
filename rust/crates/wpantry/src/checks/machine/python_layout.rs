@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! What an interpreter the OS or a package manager vouches for looks like on
 //! disk, read without running it. wpantry never starts such a Python: on a

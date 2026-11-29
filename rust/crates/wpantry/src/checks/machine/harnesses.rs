@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! What AI coding harnesses load, the attack surface beyond their own
 //! version: MCP servers (often `npx some-package` with no version pinned),

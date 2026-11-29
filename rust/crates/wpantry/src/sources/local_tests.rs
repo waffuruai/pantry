@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Local sources (`path = ...`), read into the copy a fetched source makes.
 //! The oracle throughout is the copy on disk where

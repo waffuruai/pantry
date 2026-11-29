@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Characters that hide or reorder text: bidi controls, tag characters,
 //! flags, and words that mix scripts or use confusable letters.

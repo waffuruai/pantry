@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! The live progress line while a scan runs: a spinner, what the scan is
 //! doing (the step, the directory or file it is reading) and the elapsed

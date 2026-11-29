@@ -1,3 +1,4 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
 # SPDX-License-Identifier: MIT
 """Vet the GitHub Actions the workflows use, the way cargo vet vets crates.
 

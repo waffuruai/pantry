@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Launch agents and daemons (macOS), systemd units and autostart entries (Linux).
 

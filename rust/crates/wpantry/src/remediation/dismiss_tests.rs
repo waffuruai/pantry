@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! `wpantry ignore` as a library call: a real repo scan, the command, and
 //! the next scan, over a temp cache, a temp home and a temp config folder.

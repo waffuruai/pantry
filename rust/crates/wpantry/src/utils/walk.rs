@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! The bounded directory walk every repo check shares, and what it never
 //! enters: build output and dependency directories ([`PRUNE`]), and for the

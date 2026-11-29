@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Third-party scripts on a page: `<script src="https://…">` with no
 //! `integrity=` hash means whoever controls that host controls the page.

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! The sources file (`specs/design/sources-file.md`): every outside source
 //! wpantry reads, declared once in `assets/defaults/sources.toml` and

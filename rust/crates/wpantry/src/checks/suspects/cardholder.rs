@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Cardholder data in the clear: a primary account number (PAN) written
 //! into source, a `.env`, a JSON/CSV/log file or a fixture, and code that

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Rules to a scannable [`Rules`]: strings to atoms, conditions to closures.
 //!

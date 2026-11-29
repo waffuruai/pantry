@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! `wpantry fix secret <id>`: take a committed secret out of a repo's git
 //! history, a step at a time, with a person at the terminal. The secret

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! wpantry: the vulnerabilities that apply to this computer. The CLI
 //! contract is specs/cli-contract.md; this binary owns stdout, stderr and

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Work spread over threads: [`par_map`] for probes that wait on a
 //! subprocess or the network.

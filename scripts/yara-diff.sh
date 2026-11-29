@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
 # SPDX-License-Identifier: MIT
 # Compare wpantry-yara with the reference yara on a corpus: both scan it with
 # the same rules inside one throwaway container (offline, read-only, non-root),

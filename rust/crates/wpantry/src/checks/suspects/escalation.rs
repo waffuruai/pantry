@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Privilege escalation and persistence: a download piped into a shell,
 //! setuid bits, sudoers, ssh keys, launch daemons and agents, cron jobs,

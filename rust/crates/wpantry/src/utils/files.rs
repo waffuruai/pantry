@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Files and paths: `$HOME` (and a temporary one for tests), reading a
 //! file with a size cap, globs, `realpath`, a fingerprint of a set of

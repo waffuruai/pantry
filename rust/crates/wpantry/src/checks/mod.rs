@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! The scan: gather the inventory, ask each source only about what is here,
 //! and turn the answers into findings. Areas live in [`machine`] and

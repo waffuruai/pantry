@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Crypto wallet addresses, recognised by shape and checksum rather than
 //! by a regular expression, so a 34-character word is an address only

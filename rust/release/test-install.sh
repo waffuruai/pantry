@@ -1,4 +1,5 @@
 #!/bin/sh
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
 # SPDX-License-Identifier: MIT
 #
 # install.sh against a fake release on disk (WPANTRY_DOWNLOAD_BASE=file://…),

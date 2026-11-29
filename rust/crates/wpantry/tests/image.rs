@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! F12 against a real engine: pull small Alpine and Debian images, export
 //! them through `images::packages`, and check what was read and that no

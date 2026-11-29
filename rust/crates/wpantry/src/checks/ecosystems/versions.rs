@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Ecosystem-agnostic version ordering, good enough to pick a fixed version
 //! (Python: `versions.py`, which this matches case for case).

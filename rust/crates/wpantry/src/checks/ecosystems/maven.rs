@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Maven ordering, as maven-artifact's `ComparableVersion` sorts (3.9): the
 //! version splits on ".", "-" and digit/letter transitions into a tree of

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! OSV's answers kept current from its change lists, so a version asked
 //! about once isn't asked again: OSV publishes, per ecosystem, every

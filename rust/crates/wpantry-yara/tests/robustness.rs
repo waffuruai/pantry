@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Hostile input never panics or hangs: random and mutated files through
 //! every module, and mangled rule text through the compiler. A small

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! `pnpm-lock.yaml` → `npm`, read line by line. The `packages:` keys name
 //! every installed package: v9 as `name@version`, v6 as `/name@version`,

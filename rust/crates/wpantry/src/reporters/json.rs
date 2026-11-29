@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! The JSON report: the contract's envelope, schema 1
 //! (`specs/cli-contract.md`), and with `--history` the logs under `history`.

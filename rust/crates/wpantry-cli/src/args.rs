@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! The command line, declared with [`wcli`]: every command, option and
 //! argument once, with its help; [`parse`] turns the words into a

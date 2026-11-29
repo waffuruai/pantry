@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Dependency names one keystroke from a popular package: `lodahs`,
 //! `reqeusts`, `@babe1/core`. A squat registers the name people mistype and

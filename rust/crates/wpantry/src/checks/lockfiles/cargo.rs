@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! `Cargo.lock` v1–v4 → `crates.io`. Only packages from the crates.io index
 //! count: workspace members (no `source`), `path` and `git` packages and

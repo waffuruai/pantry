@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Risk: a scan tells its watch steps out of the order `steps` promised,
 //! skips one, or tells a finding twice or not at all. Oracle: `steps` for

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! The container images behind running containers and the ones the repos
 //! build from or run, read through the local engine

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! `wpantry fix ca-trust`: distrust the leaked roots in the system trust
 //! store, by the OS's own mechanism (a blocklist directory, `ca-certificates.conf`,

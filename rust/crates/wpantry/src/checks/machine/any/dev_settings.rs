@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Developer-tool guardrails, the same on every OS: the editors' extension
 //! update cooldown (a compromised extension version is pulled from the

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! `composer.lock` → `Packagist`: `packages` and `packages-dev`. Packages
 //! installed from a `path` repository are local and skipped, as are branch

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! How this wpantry got onto the machine, and how to replace it with a
 //! newer release without trusting the download: the release's `SHA256SUMS`

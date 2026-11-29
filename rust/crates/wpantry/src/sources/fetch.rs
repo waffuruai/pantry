@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Fetching a source (`specs/design/sources-file.md`). Every request a
 //! source makes goes through here: it reads at most the source's

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! `wpantry report --jsonl`: one JSON object per finding, joining what the
 //! cache knows about it (the finding, the full OSV record, the exposure's

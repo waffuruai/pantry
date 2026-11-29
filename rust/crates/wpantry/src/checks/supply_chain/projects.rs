@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Each repo's locked dependencies against OSV, and how to move one to
 //! its fixed version (a step in the repo, never run unattended).

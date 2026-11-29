@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Hardcoded passwords in source and config: a `password`, `passwd`, `pwd`
 //! or `secret` assignment whose value is a known-weak password. The bundled

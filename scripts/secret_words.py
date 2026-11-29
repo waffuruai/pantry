@@ -1,3 +1,4 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
 # SPDX-License-Identifier: MIT
 """Build the word list the secret scan's readable-text check uses.
 

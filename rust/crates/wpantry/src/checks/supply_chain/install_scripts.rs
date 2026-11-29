@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! The install-scripts allowlist: which npm packages may run code at install
 //! time without a warning, and at which versions. An entry is `name` (any

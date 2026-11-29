@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Desktop apps against CVE records: the macOS apps in /Applications and
 //! the Linux Flatpaks and snaps that Pantry's reviewed table ([`APPS`])

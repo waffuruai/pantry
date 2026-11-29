@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! CISA's Known Exploited Vulnerabilities list, refetched daily with an
 //! ETag. Unreachable with nothing cached is `Offline`, never clean.

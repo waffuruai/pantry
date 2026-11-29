@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Running programs: always from an argument vector, never a shell string
 //! (S6), with stdin closed, `NO_COLOR=1`, a deadline and capped output;

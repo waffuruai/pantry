@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! The terminal report: the latest scan grouped as the HTML report groups
 //! it ([`wpantry::reporters::view`]), each area a heading over a table of

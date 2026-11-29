@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! PDFs, read the way pdfid does: count the names that make a PDF do
 //! things, outside its stream data and with `#xx` escapes decoded first (a

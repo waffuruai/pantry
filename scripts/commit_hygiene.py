@@ -1,3 +1,4 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
 # SPDX-License-Identifier: MIT
 """Commit hygiene: no AI or bot attribution in what a pull request would merge.
 

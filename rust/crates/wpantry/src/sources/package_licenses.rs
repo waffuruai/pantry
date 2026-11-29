@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! deps.dev: each locked package's declared licenses, fetched side by
 //! side and cached for 30 days. deps.dev covers npm, PyPI, crates.io, Go,

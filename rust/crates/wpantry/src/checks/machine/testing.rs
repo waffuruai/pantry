@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! What the machine tests share: a machine that answers commands from a
 //! table, files written into a temporary directory, a scan over a temporary

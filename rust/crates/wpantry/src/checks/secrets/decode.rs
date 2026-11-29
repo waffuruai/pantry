@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! betterleaks' decoding (its `detect/codec`): each pass finds the percent,
 //! unicode (`U+0041`, `A`, `\\u0041`), hex and base64 runs in the last

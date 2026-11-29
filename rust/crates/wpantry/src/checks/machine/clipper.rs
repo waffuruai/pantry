@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Clipboard clippers on this machine, found in its files. A clipper
 //! watches the clipboard for a wallet address and replaces it with its

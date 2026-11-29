@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Colour on a terminal: failures red, warnings yellow, what's fine green,
 //! headings bold. Only when the stream is a terminal, `NO_COLOR` is unset or

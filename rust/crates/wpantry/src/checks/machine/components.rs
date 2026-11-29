@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! What the inventory found against OSV, end of life and (PostgreSQL) the
 //! project's own table, and mise and the tools endoflife.date doesn't know

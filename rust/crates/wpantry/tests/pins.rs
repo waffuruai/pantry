@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! S1: every dependency is pinned `=x.y.z`, from the PRD's allowlist only,
 //! and the toolchain is exact.

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Settings inside Apple's own apps: Terminal's Secure Keyboard Entry and
 //! Safari opening downloads on its own.

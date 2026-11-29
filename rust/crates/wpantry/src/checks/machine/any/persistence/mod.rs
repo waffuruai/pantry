@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Persistence: every place a program can arrange to run again, listed and
 //! diffed against the list from the last scan. An infostealer or a

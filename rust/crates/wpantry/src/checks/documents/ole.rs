@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Legacy binary Office files (`.doc`, `.xls`, `.ppt`): an OLE compound
 //! file whose directory names are UTF-16 in the file, so macros, embedded

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Hash lookups for a flagged file, only after the user said yes once: the
 //! file's SHA-256, never the file, goes to YARAify (CC0, no key), url("circl-hashlookup")

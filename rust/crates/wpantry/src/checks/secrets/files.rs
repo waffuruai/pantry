@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! `--deep`'s secret scan of files: every file in scope, not only git
 //! history, so a key in an uncommitted `.env`, in `~/.aws` or under `/opt`

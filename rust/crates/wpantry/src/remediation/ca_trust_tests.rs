@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 use super::*;
 use crate::checks::machine::ca_trust::{Checker, ISSUERS, certificates};

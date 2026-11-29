@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! `wpantry recheck ID --from-scan N`: is one finding of the latest scan
 //! still there? It looks at the machine for that one component, at the

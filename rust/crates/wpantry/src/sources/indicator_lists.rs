@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Indicator lists, refreshed daily into the rules directory:
 //! signature-base's hash, filename and C2 lists (Florian Roth, Detection

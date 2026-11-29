@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! What `--deep` reads: `~` first, then the rest of the computer this user
 //! can read, as roots of the files pass that don't overlap.

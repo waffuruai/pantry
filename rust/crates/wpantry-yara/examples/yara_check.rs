@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Compile a rules file and report what didn't compile; optionally scan files
 //! with it and print `rule path` per match, the way `yara -r` does, so the

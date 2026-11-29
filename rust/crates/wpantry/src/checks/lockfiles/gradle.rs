@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! `gradle.lockfile` → `Maven`: one `group:artifact:version=configurations`
 //! line per module; comments and the `empty=` line are skipped. The

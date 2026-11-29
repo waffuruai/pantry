@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! The user docs name only real wpantry commands and flags: every `wpantry`
 //! command and `--flag` in docs/public/*.md is checked

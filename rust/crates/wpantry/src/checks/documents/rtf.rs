@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! RTF: embedded objects are the vector (the equation editor,
 //! CVE-2017-11882, came this way), and a malformed header is the evasion

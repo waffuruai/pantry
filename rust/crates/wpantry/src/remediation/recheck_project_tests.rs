@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Project package re-checks. Oracle: the scan itself. Each finding below is
 //! made by the real lockfile check (`projects`) or, for an installed Python

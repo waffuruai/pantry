@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Raster images: what the bytes are by magic against what the name says,
 //! a payload after the image's last byte (a zip, a program, a script

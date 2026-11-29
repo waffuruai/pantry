@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Compile every rules file in a directory, or read a compiled bundle, and
 //! print what loaded and how long it took:

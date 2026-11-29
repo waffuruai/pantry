@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Container images (F12): `docker|podman create` then `export` to a temp
 //! directory, read by the same extractors as the machine and the repos (the

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! The repos a scan covers: every git checkout found by a bounded walk of
 //! $HOME (or of each `--path`), their lockfiles, the container images their

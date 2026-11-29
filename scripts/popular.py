@@ -1,3 +1,4 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
 # SPDX-License-Identifier: MIT
 """Regenerate the popular package names the typosquat check compares dependencies against.
 

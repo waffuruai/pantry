@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Property lists (macOS `Info.plist`), XML or binary (`bplist00`), read
 //! into JSON values: dict → object, array → array, string/date → string,

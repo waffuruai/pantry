@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! `Gemfile.lock` → `RubyGems`: the `specs:` of every `GEM` section (gems
 //! from a gem server). `GIT`, `PATH` and `PLUGIN SOURCE` sections are local

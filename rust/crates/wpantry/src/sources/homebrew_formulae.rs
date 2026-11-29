@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Where a Homebrew formula's source comes from, from formulae.brew.sh's
 //! API (`api/formula/<name>.json`): its stable and head URLs, its homepage

@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Erlang/OTP installs, read from their release files: `erl` is never run
 //! (asking it for its version boots a VM and runs code). An OTP install

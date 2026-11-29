@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! The library's tree says what the code does (`specs/design/source-layout.md`):
 //! the five folders, and only the core files beside them, each with its

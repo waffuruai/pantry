@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! PDFs, Office documents, RTF and images in the repos, read by
 //! [`crate::checks::documents`], and ClamAV over the same files when it is

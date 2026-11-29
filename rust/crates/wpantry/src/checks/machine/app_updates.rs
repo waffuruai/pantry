@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Apps and browsers behind their latest release: apps against their
 //! Homebrew cask and the Electron they bundle, browsers against their

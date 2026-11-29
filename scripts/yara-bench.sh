@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
 # SPDX-License-Identifier: MIT
 # Time and peak memory of loading a rules directory: compiled from source,
 # then read back from the compiled bundle that compile writes. Prints one

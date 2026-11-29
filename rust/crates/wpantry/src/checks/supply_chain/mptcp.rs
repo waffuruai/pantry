@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
 // SPDX-License-Identifier: MIT
 //! Programs that listen with Multipath TCP on. CVE-2026-98432 (the Linux
 //! kernel's IPv4 TCP handshake use-after-free, kernels 4.4 and later, CVSS

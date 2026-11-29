@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Who can sit down at the machine or become root: automatic login and
 //! passwordless sudo.
 

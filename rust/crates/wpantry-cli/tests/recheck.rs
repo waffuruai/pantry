@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! `wpantry recheck` from the outside (specs/cli-contract.md, "recheck"):
 //! the built binary with a scratch HOME, cache and PATH, stand-in tools and
 //! a fake Cellar. Nothing here touches the real Homebrew, mise or cache.

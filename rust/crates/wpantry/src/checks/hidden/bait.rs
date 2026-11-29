@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Identifiers written to bait a model into calling them. The terms are
 //! data: `assets/defaults/bait.toml`.
 

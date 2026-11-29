@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! What confines programs and keeps commands from being planted:
 //! AppArmor or SELinux, and world-writable directories on PATH.
 

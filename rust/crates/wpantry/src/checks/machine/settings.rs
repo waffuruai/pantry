@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The machine's own security settings: disk encryption, the firewall,
 //! Gatekeeper and SIP, automatic updates, remote access and sharing,
 //! guest and automatic login, the screen lock, and the rest of what the

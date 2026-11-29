@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 use crate::checks::documents::{ids, scan_bytes};
 
 #[test]

@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Tokens of the YARA rule language.
 //!
 //! The lexer is a cursor the parser drives: hex strings (`{ 4D 5A ?? }`) and

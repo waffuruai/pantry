@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Compiled rules, written out and read back ([`crate::Compiler::bundle`],
 //! [`crate::Compiler::add_bundle`]): each rule's metadata, its condition's
 //! syntax tree and its strings already compiled to patterns and atoms. Read

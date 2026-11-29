@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Check that every `wpantry` command and flag the user docs mention exists
 //! (docs/public/*.md), against the binary's own help.
 //!

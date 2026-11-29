@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! `wpantry fix extension-cooldown`: the one posture fix that edits files,
 //! setting the extension install cooldown in every editor's settings.
 //! The check is [`crate::checks::machine::any::dev_settings`].

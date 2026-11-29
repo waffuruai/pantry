@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! `brew vulns` (Homebrew formulae), the one scanner still delegated: it
 //! reruns only when the installed formulae change or a day passes.
 

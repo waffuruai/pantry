@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Text in a repo that reads one way to a person and another to a parser
 //! or a model: Unicode bidirectional overrides that reorder what the eye
 //! sees (Trojan Source, CVE-2021-42574), tag characters and zero-width

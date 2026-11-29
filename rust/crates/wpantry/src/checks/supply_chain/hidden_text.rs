@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Text in the repos that reads one way and runs another, found by
 //! [`crate::checks::hidden`].
 

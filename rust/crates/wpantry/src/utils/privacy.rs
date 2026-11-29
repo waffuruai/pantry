@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The folders an unattended scan (`--no-personal-files`) never opens.
 //!
 //! On macOS, listing or opening anything inside `~/Documents`, `~/Desktop`

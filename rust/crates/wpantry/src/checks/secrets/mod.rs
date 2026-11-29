@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Pantry's secret scanner: betterleaks' rules (pantry-rules' YARA
 //! translation, [`rules`]) run by `wpantry-yara`, with betterleaks' matching
 //! rules, so a file reports what betterleaks v1.10.0 reports for it:

@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 use super::*;
 use crate::checks::supply_chain::testing::CARGO_LOCK;
 use crate::checks::supply_chain::{projects, testing};

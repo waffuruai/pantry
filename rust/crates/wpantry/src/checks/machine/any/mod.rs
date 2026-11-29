@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! What every OS shares: the encrypted-DNS helpers ([`dns`]), the
 //! developer-tool settings ([`dev_settings`]), and the persistence inventory
 //! ([`persistence`]), which each OS extends with its own places.

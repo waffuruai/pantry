@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! A small backtracking regular-expression engine, in tree rather than a
 //! crate (the PRD's dependency allowlist), for the patterns the scanner reads
 //! tool output with: the catalog's version patterns, tool listings, release

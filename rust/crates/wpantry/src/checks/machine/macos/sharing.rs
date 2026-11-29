@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! What the Mac offers the network or people nearby: Remote Login, Screen
 //! and File Sharing, Remote Apple Events and Management, Internet,
 //! Printer and Bluetooth Sharing, and AirDrop.

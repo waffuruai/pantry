@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Modules: structured data about a file that conditions can read (`pe`,
 //! `elf`) and functions over its bytes (`math`, `hash`).
 //!

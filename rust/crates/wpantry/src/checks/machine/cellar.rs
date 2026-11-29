@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Homebrew formulae poured without `brew`: mise's `brew:` engine puts
 //! bottles into the Homebrew prefix (`/opt/homebrew`, `/home/linuxbrew/
 //! .linuxbrew`) without installing the `brew` command, so `brew vulns` never

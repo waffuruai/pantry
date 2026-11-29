@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 use super::*;
 use crate::finding::Finding;
 use crate::utils::net::Fake;

@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The application firewall: on, stealth mode, and logging.
 
 use super::read;

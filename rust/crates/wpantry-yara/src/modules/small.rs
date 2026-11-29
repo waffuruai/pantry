@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The small YARA modules: `console` (logging, always true), `string`
 //! (`to_int`, `length`) and `time` (`now`).
 

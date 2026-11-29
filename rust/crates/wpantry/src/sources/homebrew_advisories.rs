@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Homebrew's advisory database (`github.com/Homebrew/advisory-database`,
 //! CC0): OSV records `BREW-<formula>-<CVE>` for the CVEs a homebrew-core
 //! formula's `patch` resolves, each with the Homebrew version and revision

@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Risk: a scan tells its watch steps out of the order `steps` promised,
 //! skips one, or tells a finding twice or not at all. Oracle: `steps` for
 //! the same options, and the scan's own outcome (no ignore file here, so

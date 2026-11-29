@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Hostile input never panics or hangs: random and mutated files through
 //! every module, and mangled rule text through the compiler. A small
 //! deterministic generator stands in for a fuzzer (no dependencies).

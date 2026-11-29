@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The narrow re-check of a posture finding (a machine setting): the one
 //! probe the scan ran for that rule, run again alone, over the same
 //! command runner. Nothing else of the posture pass runs.

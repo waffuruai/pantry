@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Find the tools in [`catalog::TOOLS`] on this machine: every copy on PATH
 //! and every runtime a version manager has installed, active or not.
 //!

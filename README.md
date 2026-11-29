@@ -1,4 +1,4 @@
-<!-- See COPYRIGHT in the repository root. -->
+<!-- SPDX-License-Identifier: MIT -->
 # Pantry
 
 Waffuru's vulnerability scanner for your computer and your code. It finds what actually applies to this machine, not everything that might. The command is `wpantry`.

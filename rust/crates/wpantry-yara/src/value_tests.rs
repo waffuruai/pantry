@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 use super::*;
 
 fn double(_: &FnCtx, args: &[Value]) -> Value {

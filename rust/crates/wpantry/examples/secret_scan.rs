@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Scan files with the bundled secret rules and print each finding as
 //! `path<TAB>rule<TAB>line<TAB>start col<TAB>end col<TAB>tags`, with the time
 //! per file on stderr: for comparing with betterleaks' report on the same

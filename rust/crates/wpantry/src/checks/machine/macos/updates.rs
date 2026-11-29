@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Software Update, the App Store, and XProtect's definitions.
 
 use super::read;

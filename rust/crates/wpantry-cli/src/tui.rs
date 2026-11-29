@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The terminal report: the latest scan grouped as the HTML report groups
 //! it ([`wpantry::reporters::view`]), each area a heading over a table of
 //! its rows, then what couldn't be checked and the update plan in batches.

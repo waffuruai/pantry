@@ -1,4 +1,4 @@
-# See COPYRIGHT in the repository root.
+# SPDX-License-Identifier: MIT
 """popular.py against faked registries:
 
     python3 -m unittest discover -s scripts

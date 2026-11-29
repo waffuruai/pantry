@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! YARA's `dotnet` module, the part rules use most: whether a PE is a .NET
 //! assembly, its runtime version and its metadata streams. The metadata
 //! tables (`assembly`, `resources`, …) aren't read yet; rules naming them are

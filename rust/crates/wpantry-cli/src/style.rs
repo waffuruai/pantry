@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Colour on a terminal: failures red, warnings yellow, what's fine green,
 //! headings bold. Only when the stream is a terminal, `NO_COLOR` is unset or
 //! empty (no-color.org) and `TERM` isn't "dumb"; pipes, files, CI logs and

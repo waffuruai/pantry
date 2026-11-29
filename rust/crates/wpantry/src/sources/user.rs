@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The user's own sources (`~/.config/wpantry/sources.toml`, or
 //! `--sources FILE`; [`crate::sources::file::merged`] says what one may be):
 //! each asked about once, fetched into the rules and indicator directories,

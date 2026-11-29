@@ -1,4 +1,3 @@
-// See COPYRIGHT in the repository root.
 use super::*;
 
 /// `text` as a gzip file of stored (uncompressed) blocks, with `name` in

@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 use crate::{Compiler, ScanOptions, Syntax};
 
 /// Rules that use every kind of string, modifier and condition the format

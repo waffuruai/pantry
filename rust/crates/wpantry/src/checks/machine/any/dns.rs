@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! What the encrypted-DNS check on each OS shares: reading a resolver
 //! list, telling a loopback or LAN address from a public one, naming the
 //! local stubs that forward over TLS or HTTPS, and the one sentence a

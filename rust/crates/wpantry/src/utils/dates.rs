@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Calendar dates as days since 1970-01-01, without a crate.
 
 /// Days since 1970-01-01 for an ISO date (YYYY-MM-DD).

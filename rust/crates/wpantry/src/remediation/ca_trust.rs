@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! `wpantry fix ca-trust`: distrust the leaked roots in the system trust
 //! store, by the OS's own mechanism (a blocklist directory, `ca-certificates.conf`,
 //! or a rewritten bundle), as root, and check the store no longer trusts them.

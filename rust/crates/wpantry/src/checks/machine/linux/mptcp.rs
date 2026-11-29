@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Multipath TCP: off, and no program still listening with it.
 
 use crate::checks::machine::settings::{Check, Outcome, Runner, Severity, admin};

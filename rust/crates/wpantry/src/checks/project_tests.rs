@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 use super::*;
 use crate::checks::machine::testing::{self, write};
 use crate::utils::net::{Fake, Response};

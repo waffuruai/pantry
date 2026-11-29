@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Maven ordering, as maven-artifact's `ComparableVersion` sorts (3.9): the
 //! version splits on ".", "-" and digit/letter transitions into a tree of
 //! numbers, qualifiers and sub-lists (each "-" or transition opens one);

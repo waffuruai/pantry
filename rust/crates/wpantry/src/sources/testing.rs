@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Test helpers the sources and their checks share.
 
 use crate::db::Cache;

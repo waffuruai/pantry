@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Gradle builds without a `gradle.lockfile` → `Maven`: the direct
 //! dependencies a build script (`build.gradle`, `build.gradle.kts`) or a
 //! version catalog (`gradle/*.versions.toml`) spells out. Nothing is

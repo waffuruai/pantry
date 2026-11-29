@@ -1,4 +1,4 @@
-# See COPYRIGHT in the repository root.
+# SPDX-License-Identifier: MIT
 """Regenerate the popular package names the typosquat check compares dependencies against.
 
 rust/crates/wpantry/assets/defaults/popular.toml is compiled into wpantry, so the check works

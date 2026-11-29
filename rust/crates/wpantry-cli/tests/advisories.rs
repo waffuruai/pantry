@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Offline regression fixtures for the advisory boundaries checked on
 //! 2026-10-30 (tests/advisories/2026-10-30): the public OSV records as they
 //! stood, replayed through the cache, against synthetic lockfiles that hold the

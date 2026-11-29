@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 use super::*;
 use crate::checks::Outcome;
 use crate::history::{ScanDetail, ScanRow};

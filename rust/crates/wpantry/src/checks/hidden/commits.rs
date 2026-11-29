@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Commit messages carrying hidden text.
 
 use crate::checks::hidden::instructions::{Mode, first_agent_instruction};

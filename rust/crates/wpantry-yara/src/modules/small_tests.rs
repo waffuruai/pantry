@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 use crate::{Compiler, ScanOptions, Syntax};
 
 fn holds(src: &str) -> bool {

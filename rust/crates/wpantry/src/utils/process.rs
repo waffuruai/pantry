@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Running programs: always from an argument vector, never a shell string
 //! (S6), with stdin closed, `NO_COLOR=1`, a deadline and capped output;
 //! finding them on PATH and inside installed apps.

@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Following a scan while it runs: the steps it takes, in order, what it is
 //! reading now and the findings each step makes, for a caller that runs the
 //! scanner as a child process (the CLI's `scan --events`). A [`Watch`] sees

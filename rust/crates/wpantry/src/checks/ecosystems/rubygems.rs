@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! RubyGems ordering, as `Gem::Version#<=>` sorts (rubygems
 //! `lib/rubygems/version.rb`): a "-" reads as ".pre.", trailing zero
 //! segments and zeros before the first letter of a pre-release are dropped,

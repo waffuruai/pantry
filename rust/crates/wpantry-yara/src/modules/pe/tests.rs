@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The `pe` module against a hand-built DLL with every structure it reads.
 
 use super::resources::tests::{resource_section, version_resource};

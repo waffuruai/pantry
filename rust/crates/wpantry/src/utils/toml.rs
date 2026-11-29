@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The subset of TOML lockfiles use, read line by line: `[table]` and
 //! `[[array]]` headers, `key = value` pairs with basic or literal strings,
 //! inline tables and arrays (which may span lines). Values other than

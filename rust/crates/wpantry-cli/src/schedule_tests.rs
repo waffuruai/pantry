@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 use super::*;
 use std::sync::Mutex;
 use wpantry::utils::files::test_home;

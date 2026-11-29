@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 use super::*;
 use crate::checks::TAG_PREFIX;
 use crate::checks::machine::components::components;

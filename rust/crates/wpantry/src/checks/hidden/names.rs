@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! File names that hide what a file is: an executable dressed as a
 //! document.
 

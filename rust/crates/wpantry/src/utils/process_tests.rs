@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 use super::super::files::test_home;
 use super::super::temp::TempDir;
 use super::*;

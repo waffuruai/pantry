@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Obfuscation: a string decoded at run time and fed to `eval` or
 //! `exec`, a payload kept as an array of numbers, a hand-rolled decoder
 //! that builds text from character codes, and source written as escapes.

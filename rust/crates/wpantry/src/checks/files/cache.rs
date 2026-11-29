@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The files pass's cache: each check's result for each file, kept while
 //! the file is unchanged (its device, inode, size and modification time)
 //! and the check's code is the same, so a scan reads only what changed.

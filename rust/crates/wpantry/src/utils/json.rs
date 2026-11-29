@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! JSON in and out. In: `serde_json::Value`, parsed with a size cap (and
 //! serde_json's own depth cap of 128), walked by hand with the helpers here.
 //! Out: [`J`], an ordered value printed exactly as Python's `json.dumps`

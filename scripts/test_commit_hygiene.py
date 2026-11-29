@@ -1,4 +1,4 @@
-# See COPYRIGHT in the repository root.
+# SPDX-License-Identifier: MIT
 """commit_hygiene.py against made-up commits and PR text, with the GitHub API faked:
 
     python3 -m unittest discover -s scripts

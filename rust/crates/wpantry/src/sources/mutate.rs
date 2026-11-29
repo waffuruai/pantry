@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Hostile-input tests for every source's reader (S3): each is served
 //! seeded corruptions of a good answer (bits flipped, cut short, bytes
 //! inserted, deleted and repeated, other JSON, deep nesting, huge numbers)

@@ -1,4 +1,3 @@
-// See COPYRIGHT in the repository root.
 //! A zip's central directory and its members, read without a crate and
 //! without touching a member until it is asked for. Enough for an Office
 //! container: stored and deflated members, with zip64, encryption, other

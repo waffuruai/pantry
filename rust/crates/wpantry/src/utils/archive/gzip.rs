@@ -1,4 +1,3 @@
-// See COPYRIGHT in the repository root.
 //! gzip (RFC 1952): one member, inflated by [`super::deflate`] and checked
 //! against its trailer's CRC-32 and length. A file that isn't gzip, is cut
 //! short, inflates past `max` or fails its checks is `None`.

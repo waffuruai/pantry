@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! wpantry: the vulnerabilities that apply to this computer. The CLI
 //! contract is specs/cli-contract.md; this binary owns stdout, stderr and
 //! exit codes, the library does the work.

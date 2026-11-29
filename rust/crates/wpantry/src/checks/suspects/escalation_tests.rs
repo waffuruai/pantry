@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 use super::super::{Kind, ids, scan_text};
 use super::*;
 

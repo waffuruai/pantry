@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Which CISA KEV entries name a product Pantry tracks by version: the
 //! (`vendorProject`, `product`) pairs exactly as the catalog spells them.
 //! Data only; `exploited` matches them. A product ending in `*` matches

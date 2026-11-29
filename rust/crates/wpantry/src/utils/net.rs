@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! HTTP behind a trait: one `ureq` + `rustls` implementation, and a fake for
 //! tests that answers from a closure and records every request. Every
 //! request names us and times out after 30 s; callers decide what an offline

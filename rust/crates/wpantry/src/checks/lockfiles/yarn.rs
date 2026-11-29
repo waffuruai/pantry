@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! `yarn.lock` → `npm`, read line by line. Each unindented line opens an
 //! entry keyed by its descriptors (`"a@^1, a@^1.1":`); its two-space
 //! indented fields hold the version. Yarn 1 writes `version "1.2.3"` and

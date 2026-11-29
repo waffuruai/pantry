@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! ClamAV over a list of files, when it is installed: `clamdscan` with the
 //! daemon's file descriptors passed, else `clamscan`, with a file list and
 //! a ten-minute cap. The signature hits come back by path.

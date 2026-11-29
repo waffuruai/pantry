@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! YARA's `math` module: statistics over a range of the file or a string.
 
 use super::{Module, window};

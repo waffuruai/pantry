@@ -1,4 +1,3 @@
-// See COPYRIGHT in the repository root.
 use super::*;
 
 #[test]

@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 use super::*;
 // For the one unix-only test, which fakes npm with a shell script.
 #[cfg(unix)]

@@ -1,4 +1,3 @@
-// See COPYRIGHT in the repository root.
 //! DEFLATE (RFC 1951), enough to read an Office part or a PDF object
 //! stream without a crate: stored, fixed and dynamic blocks, decoded a bit
 //! at a time with puff's canonical-Huffman algorithm. Bounded: it gives up

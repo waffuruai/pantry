@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! RTF: embedded objects are the vector (the equation editor,
 //! CVE-2017-11882, came this way), and a malformed header is the evasion
 //! that goes with it. The control words are read lowercased, up to the

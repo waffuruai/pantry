@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Stopping a program that ran past its deadline, and what it started.
 //!
 //! A program that times out is usually a wrapper (a package manager, a shell

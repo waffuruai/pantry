@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Semantic Versioning 2.0.0 precedence (semver.org §11), for crates.io,
 //! npm, SwiftURL, Pub, Hex and NuGet. Lenient where lockfiles are: a leading
 //! "v", and any number of numeric core parts (NuGet's four), missing parts

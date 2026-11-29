@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! OSV's answers kept current from its change lists, so a version asked
 //! about once isn't asked again: OSV publishes, per ecosystem, every
 //! advisory id with the time it last changed, newest first

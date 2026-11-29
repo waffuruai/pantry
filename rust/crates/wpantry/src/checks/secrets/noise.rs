@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Where betterleaks' generic rules (`generic-*`) are noise, and what the
 //! scan does about it. Provider rules read and report every file. On three
 //! histories (2026-11-21) translations, bundles and docs held 87% of the

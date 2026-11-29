@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Who can sit down at the Mac: the Guest account, automatic login,
 //! password hints, the screen lock and screen saver, and whether the
 //! everyday account is an administrator.

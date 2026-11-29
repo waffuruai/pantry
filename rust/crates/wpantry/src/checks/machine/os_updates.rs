@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! OS updates: macOS Software Update, a Linux distro's advisories by the
 //! source its os-release names, and the OS packages (dpkg, apk, rpm) against
 //! OSV in the distro's own ecosystem.

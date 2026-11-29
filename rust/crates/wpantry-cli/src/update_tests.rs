@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 use super::*;
 use wpantry::utils::net::{Fake, Response};
 use wpantry::utils::temp::TempDir;

@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The event stream's own guarantees, against an in-memory reader.
 //!
 //! Risks and their oracles:

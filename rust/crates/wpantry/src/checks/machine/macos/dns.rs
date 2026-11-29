@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Whether DNS leaves the Mac encrypted.
 
 use super::super::any::dns;

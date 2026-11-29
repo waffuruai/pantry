@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Editor extensions against the lists VS Code itself uses, OSV and their
 //! marketplace's latest, and the npm packages bundled in extensions,
 //! harness plugins and desktop extensions.

@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 use super::*;
 
 fn f(kind: &str, component: &str, id: &str, status: &str) -> Finding {

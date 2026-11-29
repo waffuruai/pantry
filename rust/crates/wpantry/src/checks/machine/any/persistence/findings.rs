@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The baseline of what persists, and the findings: what is new, and what
 //! warns every scan.
 

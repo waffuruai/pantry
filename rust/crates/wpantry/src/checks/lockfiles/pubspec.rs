@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! `pubspec.lock` → `Pub`, read line by line: the `packages:` map, each
 //! package's `source:` and `version:`. Only `hosted` packages (pub.dev or
 //! another package server) count; `git`, `path` and `sdk` ones are skipped.

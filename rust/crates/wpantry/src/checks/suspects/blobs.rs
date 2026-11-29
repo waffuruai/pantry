@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Prebuilt binaries (`.node`, `.wasm`, `.so`, `.dylib`, `.dll`, `.exe`)
 //! with nothing to build them from: committed to the repo's own tree, or
 //! shipped by an npm dependency. You run what was uploaded, so they warn;

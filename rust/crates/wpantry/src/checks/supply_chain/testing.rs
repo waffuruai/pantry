@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! What the supply-chain tests share: a scan over a temporary cache, repos
 //! and lockfiles written to disk, and a fake OSV.
 

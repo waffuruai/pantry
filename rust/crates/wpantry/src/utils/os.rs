@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The operating system: which one, its clock, and on Linux the distro
 //! `/etc/os-release` names and how its packages are updated.
 

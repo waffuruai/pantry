@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! What an interpreter the OS or a package manager vouches for looks like on
 //! disk, read without running it. wpantry never starts such a Python: on a
 //! Mac without the Command Line Tools `/usr/bin/python3` is Apple's stub,

@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The narrow re-check of a package found inside a project: the one place
 //! the finding came from, read again alone, with the reader the scan used
 //! for that place. Nothing is run (no package manager, no interpreter), no

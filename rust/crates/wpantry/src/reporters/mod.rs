@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! How a scan is shown, always from what the cache keeps of it: `wpantry
 //! report` reads the latest scan ([`latest`]) and renders it, and `scan` and
 //! `fix` do the same when they finish. One grouping serves every report

@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Where a Homebrew formula's source comes from, from formulae.brew.sh's
 //! API (`api/formula/<name>.json`): its stable and head URLs, its homepage
 //! and its current stable version. A formula built from a git host's

@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Raster images: what the bytes are by magic against what the name says,
 //! a payload after the image's last byte (a zip, a program, a script
 //! riding on a picture), and code in the metadata (a web shell in EXIF

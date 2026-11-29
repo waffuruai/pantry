@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Private temporary directories, removed when dropped.
 
 use crate::error::Result;

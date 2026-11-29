@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! `pom.xml` → `Maven`: the project's own `<dependencies>`, without
 //! resolving anything. A version is taken literally, through `${…}`
 //! properties defined in the same file (`<properties>`, `project.version`

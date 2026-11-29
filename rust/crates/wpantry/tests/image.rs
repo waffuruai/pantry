@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! F12 against a real engine: pull small Alpine and Debian images, export
 //! them through `images::packages`, and check what was read and that no
 //! container is left behind. Needs docker (or podman) and the network, so it

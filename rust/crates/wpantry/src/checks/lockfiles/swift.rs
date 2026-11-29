@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! `Package.resolved` v1–v3 → `SwiftURL`. The package is the repository
 //! URL without its scheme or `.git` (`github.com/apple/swift-nio`), as OSV
 //! names SwiftURL packages; pins on a branch or revision have no version

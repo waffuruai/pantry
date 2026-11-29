@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Posture re-checks. Oracle: the probe the scan itself runs for the rule,
 //! fed a recorded `defaults` answer. No real setting is read or changed.
 use super::recheck::*;

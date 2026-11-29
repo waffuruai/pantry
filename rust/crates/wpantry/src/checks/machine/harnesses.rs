@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! What AI coding harnesses load, the attack surface beyond their own
 //! version: MCP servers (often `npx some-package` with no version pinned),
 //! plugins and desktop extensions that bundle npm packages, and skills.

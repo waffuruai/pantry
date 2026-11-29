@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! What keeps the system itself trustworthy: Gatekeeper, System Integrity
 //! Protection, the boot policy, and Lockdown Mode.
 

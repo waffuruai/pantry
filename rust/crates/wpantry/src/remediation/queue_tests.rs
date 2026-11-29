@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 use super::*;
 
 fn f(kind: &str, component: &str, vuln_id: &str, status: &str, fix_cmd: &str, auto: bool) -> Finding {

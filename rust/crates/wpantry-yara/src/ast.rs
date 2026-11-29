@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The parsed form of a rules file, before it compiles.
 
 use crate::pattern::Node;

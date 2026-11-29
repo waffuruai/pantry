@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The HTML report's bundle as the page carries it ([`write`]), and back
 //! ([`read`]). A machine scan repeats one advisory per lockfile copy and one
 //! fix command per secret in a file, so the bundle is packed: each repeated

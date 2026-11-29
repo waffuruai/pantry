@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! wpantry-yara: a YARA rule engine in safe Rust with no dependencies.
 //!
 //! It reads YARA 4.x rules ([`Syntax::Relaxed`], for rules fetched from

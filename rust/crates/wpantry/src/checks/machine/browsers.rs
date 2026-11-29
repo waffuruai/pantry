@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Browsers installed on Linux, found read-only: the binaries on PATH and
 //! what each prints for `--version`, then `snap list` and
 //! `flatpak list --app`. No network and no root.

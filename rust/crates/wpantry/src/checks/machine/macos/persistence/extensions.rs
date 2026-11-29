@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! Plugin bundles and system extensions the system loads.
 
 use crate::checks::machine::any::persistence::{Inventory, Item, Roots, Source, entries, file_item};

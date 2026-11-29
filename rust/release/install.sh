@@ -1,5 +1,5 @@
 #!/bin/sh
-# See COPYRIGHT in the repository root.
+# SPDX-License-Identifier: MIT
 #
 # Install wpantry (Pantry): download the release binary for this computer,
 # verify it, and put it on PATH.

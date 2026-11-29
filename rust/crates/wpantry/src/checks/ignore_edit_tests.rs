@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The editing engine on handmade findings and temp folders. Risks and
 //! oracles, per test: a rule that hides more than one finding (the real
 //! filter, run over the other findings), a write that changes bytes it was

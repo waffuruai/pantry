@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! What every scan found, kept: the scans themselves, each exposure from
 //! the scan that first saw it to the one that no longer did, and the fixes
 //! that were applied. `findings` stays the latest view; these tables are

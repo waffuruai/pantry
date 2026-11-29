@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# See COPYRIGHT in the repository root.
+# SPDX-License-Identifier: MIT
 # Time and peak memory of loading a rules directory: compiled from source,
 # then read back from the compiled bundle that compile writes. Prints one
 # line for each, so a regression in either shows.

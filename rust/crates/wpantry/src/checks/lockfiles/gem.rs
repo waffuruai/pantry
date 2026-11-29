@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! `Gemfile.lock` → `RubyGems`: the `specs:` of every `GEM` section (gems
 //! from a gem server). `GIT`, `PATH` and `PLUGIN SOURCE` sections are local
 //! or unversioned and skipped. A platform suffix (`1.16.0-x86_64-linux`)

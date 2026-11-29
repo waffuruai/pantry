@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! The clock: set automatically from a time server.
 
 use crate::checks::machine::settings::{Check, Outcome, Runner, Severity, admin};

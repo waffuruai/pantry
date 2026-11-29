@@ -1,4 +1,4 @@
-// See COPYRIGHT in the repository root.
+// SPDX-License-Identifier: MIT
 //! What a scan finds to check: the [`Component`] every finder returns, and
 //! the [`Status`] line it reports progress on.
 

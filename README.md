@@ -98,4 +98,6 @@ Rust crates, pinned in [rust/Cargo.toml](rust/Cargo.toml) under their own permis
 
 ## License
 
+See [COPYRIGHT](COPYRIGHT) and [file-level copyright notices](REUSE.toml).
+
 [MIT](LICENSE). The licences and notices of everything third-party built into the binary travel with it: `wpantry licenses` prints them, and each release ships them as `THIRD-PARTY-NOTICES.txt`.

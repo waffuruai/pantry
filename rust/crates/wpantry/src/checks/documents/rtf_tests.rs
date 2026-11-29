@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use crate::checks::documents::{ids, scan_bytes};
 
 #[test]

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Project package re-checks. Oracle: the scan itself. Each finding below is
 //! made by the real lockfile check (`projects`) or, for an installed Python
 //! package, written as the machine check writes it; the re-check must then

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! What keeps the system itself trustworthy: Gatekeeper, System Integrity
 //! Protection, the boot policy, and Lockdown Mode.
 

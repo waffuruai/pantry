@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 
 fn keys(token: &str) -> Vec<u64> {

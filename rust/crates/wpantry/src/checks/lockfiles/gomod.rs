@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `go.mod` → `Go`, as osv-scanner reads it: `require` lines (single and
 //! blocks), `replace` applied (a versioned old path only replaces that
 //! version; a local-path replacement has no version and drops out), and

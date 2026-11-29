@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Work spread over threads: [`par_map`] for probes that wait on a
 //! subprocess or the network.
 

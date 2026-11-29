@@ -1,3 +1,4 @@
+# See COPYRIGHT in the repository root.
 """Vendor pantry-rules' secret rules into wpantry.
 
 rust/crates/wpantry/assets/secrets/rules.yar is compiled into wpantry, so the secret scan works

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use crate::checks::machine::ca_trust::{Checker, ISSUERS, certificates};
 

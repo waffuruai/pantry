@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! PDFs, read the way pdfid does: count the names that make a PDF do
 //! things, outside its stream data and with `#xx` escapes decoded first (a
 //! name written `/J#61vaScript` is hiding). Object streams are inflated so

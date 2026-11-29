@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! macOS apps and browsers, pending macOS updates, and Docker (the engine
 //! and the images behind running containers).
 

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `wpantry sync`: refresh what the cache already knows, so a later
 //! `scan --offline` answers from it. Nothing is inventoried here:
 //!

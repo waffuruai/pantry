@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The host firewall: ufw, firewalld, nftables or iptables.
 
 use crate::checks::machine::settings::{Check, Outcome, Runner, Severity, admin};

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The clock: synchronised over NTP.
 
 use crate::checks::machine::settings::{Check, Outcome, Runner, Severity, admin};

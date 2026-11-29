@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! What can go wrong, sorted by what the caller does about it: a source that
 //! can't be reached or answers nonsense is reported `unchecked` (never
 //! clean); a missing tool is reported `MISSING`; the cache or the filesystem

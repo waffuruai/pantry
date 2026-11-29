@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! FileVault.
 
 use crate::checks::machine::settings::{Check, Outcome, Runner, Severity, admin};

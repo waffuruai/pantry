@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `wpantry report summary`: one page for a CSO, an auditor or an insurer.
 //! Where the machine stands now (what is open, by severity, and what is
 //! known to be exploited), how fast what was found got fixed against the

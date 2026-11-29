@@ -1,3 +1,4 @@
+# See COPYRIGHT in the repository root.
 """secret_rules.py against a fake pantry-rules checkout:
 
     python3 -m unittest discover -s scripts

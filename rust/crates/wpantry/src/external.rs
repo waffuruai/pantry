@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The external tools this implementation runs, for `wpantry tools`
 //! (`specs/cli-contract.md#tools---json`). The list is per implementation:
 //! the Rust one reads lockfiles, package databases and image contents

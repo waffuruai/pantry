@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The event stream's own guarantees, against an in-memory reader.
 //!
 //! Risks and their oracles:

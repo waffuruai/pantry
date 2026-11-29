@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! SVG is XML that browsers run: scripts, event handlers, `javascript:`
 //! URIs and entity declarations fail; HTML inside the image and content
 //! from another host warn. Read lowercased, up to the member cap.

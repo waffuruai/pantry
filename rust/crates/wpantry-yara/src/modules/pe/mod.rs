@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! YARA's `pe` module: headers, sections, imports, exports, resources,
 //! version information, the Rich header and Authenticode signatures of a
 //! Windows executable, with YARA's field names and its limits.

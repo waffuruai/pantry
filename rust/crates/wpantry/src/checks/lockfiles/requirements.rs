@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `requirements*.txt` → `PyPI`. Only exact pins count (`name==version`,
 //! `name===version`, optionally with extras, an environment marker or
 //! `--hash` options); ranges, wildcards, URLs, paths, editables and other

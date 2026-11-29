@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! PDFs, Office documents, RTF and images in the repos, read by
 //! [`crate::checks::documents`], and ClamAV over the same files when it is
 //! installed.

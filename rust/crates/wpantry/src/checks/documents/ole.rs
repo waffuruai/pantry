@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Legacy binary Office files (`.doc`, `.xls`, `.ppt`): an OLE compound
 //! file whose directory names are UTF-16 in the file, so macros, embedded
 //! objects, DDE fields and remote content show without walking the FAT.

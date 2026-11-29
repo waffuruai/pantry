@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Checks on each persisted program: who signed it, its quarantine
 //! attribute, and whether it runs from a temporary or hidden place.
 

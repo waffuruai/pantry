@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 
 fn s(p: &str, t: &str) -> Option<String> {

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Scanning bytes with compiled [`Rules`].
 //!
 //! One pass of the atom table finds candidate positions; each candidate is

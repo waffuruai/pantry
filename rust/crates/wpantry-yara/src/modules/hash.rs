@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! YARA's `hash` module, and the digests themselves (MD5, SHA-1, SHA-256,
 //! CRC-32), written here so the engine has no dependencies. `pe.imphash` and
 //! the signature thumbprints use them too.

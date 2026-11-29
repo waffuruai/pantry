@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use crate::utils::net::{Fake, Response};
 use serde_json::json;

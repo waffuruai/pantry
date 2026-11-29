@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! What a scan leaves out: a repo's [`FILE`] at its root, and your own
 //! ignore file ([`user_file`]). Both hold gitignore patterns in sections.
 //! Lines before any section apply to every check. `[kind]` applies to one

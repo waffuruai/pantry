@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The stopgaps `wpantry fix` runs: changes wpantry makes itself, as root
 //! where they must be, never by a scan. `wpantry fix ID` (alias `mitigate`)
 //! applies the fixes the last scan found for one advisory that may run

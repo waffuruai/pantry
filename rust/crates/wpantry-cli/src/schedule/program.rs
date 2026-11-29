@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The executable a registered job runs, read back from the job's own
 //! definition: the plist's first `ProgramArguments` string, the service's
 //! `ExecStart` word, the cron line's command word or the task's `Command`.

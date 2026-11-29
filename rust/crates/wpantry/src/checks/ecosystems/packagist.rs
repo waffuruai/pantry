@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Packagist ordering, as Composer sorts: each version is normalized by
 //! composer/semver's `VersionParser::normalize` ("v1.2" → "1.2.0.0",
 //! "1.0RC1" → "1.0.0.0-RC1", "1.x-dev" → "1.9999999.9999999.9999999-dev"),

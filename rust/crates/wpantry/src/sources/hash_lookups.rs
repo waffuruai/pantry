@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Hash lookups for a flagged file, only after the user said yes once: the
 //! file's SHA-256, never the file, goes to YARAify (CC0, no key), url("circl-hashlookup")
 //! hashlookup (known-good software, no key) and, with the user's own

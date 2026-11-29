@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Values conditions compute with, and the types modules declare.
 //!
 //! A module (`pe`, `elf`, …) describes its data once as a [`StructType`]:

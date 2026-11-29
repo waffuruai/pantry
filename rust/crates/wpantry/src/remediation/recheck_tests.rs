@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use crate::checks::machine::brew_cves::{self, Installed};
 use crate::utils::net::Fake;

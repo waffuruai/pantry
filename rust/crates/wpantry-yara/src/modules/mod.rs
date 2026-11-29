@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Modules: structured data about a file that conditions can read (`pe`,
 //! `elf`) and functions over its bytes (`math`, `hash`).
 //!

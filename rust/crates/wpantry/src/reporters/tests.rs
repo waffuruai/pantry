@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 
 /// Wordfence's licence: every format links each record, and the notices

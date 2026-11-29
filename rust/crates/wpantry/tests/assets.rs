@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! What the published crates must carry with them.
 
 use std::path::Path;

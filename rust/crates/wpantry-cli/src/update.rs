@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `wpantry update`: is there a newer release, and install it after a yes.
 //! The download is verified before anything is replaced (see
 //! `wpantry::selfinstall`); an install mise, cargo or Homebrew made is

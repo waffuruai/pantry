@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! An info-stealer prompt aimed at an AI assistant: text that tells a model
 //! to build a profile of a person from data collected about them and to
 //! rank what they own so it can be monetized. It is a cleverer cousin of

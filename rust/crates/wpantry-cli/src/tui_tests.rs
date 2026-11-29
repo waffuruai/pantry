@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use wpantry::checks::Outcome;
 use wpantry::finding::Finding;

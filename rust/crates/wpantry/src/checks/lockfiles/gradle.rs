@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `gradle.lockfile` → `Maven`: one `group:artifact:version=configurations`
 //! line per module; comments and the `empty=` line are skipped. The
 //! package is `group:artifact`, as OSV names Maven packages.

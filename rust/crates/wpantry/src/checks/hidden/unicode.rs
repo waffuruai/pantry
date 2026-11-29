@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Characters that hide or reorder text: bidi controls, tag characters,
 //! flags, and words that mix scripts or use confusable letters.
 

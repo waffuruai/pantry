@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 
 /// Oracle: a path is left out exactly while a guard names a folder at or

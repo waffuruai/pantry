@@ -1,3 +1,4 @@
+# See COPYRIGHT in the repository root.
 """Vet the GitHub Actions the workflows use, the way cargo vet vets crates.
 
 Every `uses:` in .github/workflows/ must pin an action by commit, name its

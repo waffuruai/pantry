@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The user docs name only real wpantry commands and flags: every `wpantry`
 //! command and `--flag` in docs/public/*.md is checked
 //! against the built binary's own `--help` (tests/docs/mod.rs has the

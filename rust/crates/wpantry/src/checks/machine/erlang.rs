@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Erlang/OTP installs, read from their release files: `erl` is never run
 //! (asking it for its version boots a VM and runs code). An OTP install
 //! keeps `bin/erl` under its root, often behind a symlink from a prefix's

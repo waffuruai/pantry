@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Software Update, the App Store, and XProtect's definitions.
 
 use super::read;

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Automatic security updates.
 
 use super::{ETC, text};

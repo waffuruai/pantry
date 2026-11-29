@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Homebrew formulae built from a git repo, against their CVE records'
 //! own version ranges. A C library's new CVE (libexpat's, say) reaches
 //! CVE.org and OSV within hours, but OSV's record, generated from the CVE

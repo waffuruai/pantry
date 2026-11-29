@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Debian version ordering (`dpkg --compare-versions`, deb-version(7)):
 //! [epoch:]upstream[-revision], compared epoch first, then upstream and
 //! revision by dpkg's `verrevcmp`, where `~` sorts before everything, even

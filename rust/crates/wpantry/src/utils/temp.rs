@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Private temporary directories, removed when dropped.
 
 use crate::error::Result;

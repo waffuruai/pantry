@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 
 fn f(cmd: &str, auto: bool, status: &str) -> Finding {

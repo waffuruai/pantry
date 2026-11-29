@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Third-party scripts on a page: `<script src="https://…">` with no
 //! `integrity=` hash means whoever controls that host controls the page.
 //! It warns; over plain http it fails, and on a project that asks wallets

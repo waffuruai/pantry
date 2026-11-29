@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Local sources (`path = ...`), read into the copy a fetched source makes.
 //! The oracle throughout is the copy on disk where
 //! `sources::user::place` puts it, the source's kept outcome

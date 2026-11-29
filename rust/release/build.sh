@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# See COPYRIGHT in the repository root.
 #
 # Build the release binary for one target, reproducibly (specs/01-rust-port.md
 # S3). The release workflow runs it twice per target, from two checkouts at

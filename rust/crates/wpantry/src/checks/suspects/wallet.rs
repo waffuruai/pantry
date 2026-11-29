@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Asking a crypto wallet to sign or approve: what a dapp does, and what a
 //! drainer hidden in a dependency does. A project's own signing warns; an
 //! unlimited allowance, an operation that hands the account over (a Tron

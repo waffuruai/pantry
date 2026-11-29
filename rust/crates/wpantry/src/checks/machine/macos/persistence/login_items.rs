@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Login items and the launch agents and daemons apps carry in their bundles.
 
 use crate::checks::machine::any::persistence::units::command_of;

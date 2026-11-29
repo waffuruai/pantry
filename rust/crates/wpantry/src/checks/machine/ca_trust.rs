@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Is a certificate authority this machine trusts known to be compromised?
 //! (`wpantry fix ca-trust` repairs what it finds.) A trust store fails when openssl can build a path from one of the
 //! distrusted intermediates in `assets/distrusted-ca/` (today: the eMudhra

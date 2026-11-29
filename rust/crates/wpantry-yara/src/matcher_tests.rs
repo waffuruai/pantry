@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use crate::pattern::{Syntax, parse_hex, parse_regex};
 

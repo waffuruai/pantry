@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::dns::{NE_DOH, SCUTIL_PLAIN};
 use super::*;
 use crate::checks::machine::settings::Status;

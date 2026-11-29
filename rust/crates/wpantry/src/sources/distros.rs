@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Linux distros whose advisories aren't in OSV, through their own sources:
 //! dnf's (or yum's) security advisories for Fedora, RHEL, CentOS, Rocky,
 //! Alma, Oracle and Amazon Linux, and the Arch security tracker. Unchanged

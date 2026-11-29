@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Extensions of VS Code-family editors, and the npm packages they bundle.
 //!
 //! An editor counts only when it's installed: its leftover extensions on

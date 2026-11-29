@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Test helpers the sources and their checks share.
 
 use crate::db::Cache;

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Markup that hides text from a reader: hidden elements and styles, and
 //! comments.
 

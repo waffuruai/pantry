@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::super::files::test_home;
 use super::super::temp::TempDir;
 use super::*;

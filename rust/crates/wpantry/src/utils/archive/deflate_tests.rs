@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 
 /// zlib's dynamic-block encoding of a sentence with repeats.

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use crate::sources::testing::cache;
 use crate::utils::dates::{days_from_civil, parse_date};

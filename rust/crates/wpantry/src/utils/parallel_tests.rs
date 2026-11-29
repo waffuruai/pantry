@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use std::time::{Duration, Instant};
 

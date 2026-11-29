@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! YARA's `elf` module: the header, sections, segments, dynamic entries and
 //! symbols of an ELF file, 32- or 64-bit, either byte order.
 

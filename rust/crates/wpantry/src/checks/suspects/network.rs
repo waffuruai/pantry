@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Traffic to a bare IP address instead of a name: nothing to look up,
 //! nothing to block by name, and no certificate that fits. Loopback and
 //! the unspecified address are what a dev server binds. It warns alone and

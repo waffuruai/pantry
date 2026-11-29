@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The startup files a shell reads, recorded by line.
 
 use super::{Inventory, Item, Roots, Source, entries, injects_in};

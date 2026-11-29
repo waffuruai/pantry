@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Every atom of every rule in one table, probed once per input position.
 //!
 //! Atoms are at most four bytes, so instead of an Aho-Corasick automaton the

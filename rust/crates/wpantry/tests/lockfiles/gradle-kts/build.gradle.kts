@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 plugins {
     kotlin("jvm") version "2.0.21"
     application

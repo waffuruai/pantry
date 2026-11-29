@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Whether DNS leaves the machine encrypted.
 
 use super::super::any::dns;

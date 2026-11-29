@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use std::sync::Mutex;
 use wpantry::utils::files::test_home;

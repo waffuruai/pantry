@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use crate::checks::TAG_PREFIX;
 use crate::checks::machine::components::components;

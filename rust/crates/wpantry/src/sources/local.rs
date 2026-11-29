@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Sources on this machine (`path = "..."` in a sources file of the user's
 //! own; `specs/design/sources-file.md`): a file, or for YARA rules a folder
 //! of `*.yar` files, read into the same copy a fetched source makes

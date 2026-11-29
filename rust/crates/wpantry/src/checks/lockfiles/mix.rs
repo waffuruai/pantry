@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `mix.lock` → `Hex`, read line by line. Each dependency is one line,
 //! `"app": {:hex, :package, "version", "hash", [build tools], [deps],
 //! "repo", "outer hash"},`. Only `:hex` tuples count, under the package

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Indicator lists, refreshed daily into the rules directory:
 //! signature-base's hash, filename and C2 lists (Florian Roth, Detection
 //! Rule License 1.1) and abuse.ch Feodo Tracker's botnet C2 addresses (CC0),

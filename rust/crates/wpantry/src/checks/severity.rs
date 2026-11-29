@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Every finding's severity, CVSS score and EPSS score, set once all the
 //! checks have run, in CVSS's words (LOW, MEDIUM, HIGH, CRITICAL).
 //!

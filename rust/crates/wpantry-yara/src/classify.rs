@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! What a rule is for: the operating system its targets run on and the kind
 //! of threat it names, so a scan can use only this machine's rules by
 //! default and a report can weigh a hit.

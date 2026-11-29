@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The install-scripts allowlist: which npm packages may run code at install
 //! time without a warning, and at which versions. An entry is `name` (any
 //! version, discouraged), `name@1.2.3` (that version), `name@^1.2` or

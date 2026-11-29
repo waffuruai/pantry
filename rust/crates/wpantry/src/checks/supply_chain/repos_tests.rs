@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use crate::utils::temp::TempDir;
 use crate::utils::walk::forget_walks;

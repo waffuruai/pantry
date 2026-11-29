@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! DEFLATE out (RFC 1951), without a crate: one fixed-Huffman block, the
 //! matches found through hash chains in the 32 KiB window, greedily. Fixed
 //! codes need no tables in the stream and come within a few tens of percent

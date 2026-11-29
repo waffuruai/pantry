@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `scan project --changes`: only what a commit or pull request adds,
 //! read from git and never kept (specs/cli-contract.md). Each test builds
 //! a real repo with the git on PATH; the secrets are put together at run

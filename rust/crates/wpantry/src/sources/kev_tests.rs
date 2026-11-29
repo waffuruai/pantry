@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use crate::sources::endoflife::{eol, eol_prefetch};
 use crate::sources::testing::cache;

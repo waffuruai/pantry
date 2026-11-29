@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The parsed form of a rules file, before it compiles.
 
 use crate::pattern::Node;

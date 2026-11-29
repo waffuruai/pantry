@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Fetching a source (`specs/design/sources-file.md`). Every request a
 //! source makes goes through here: it reads at most the source's
 //! `max_bytes`, a whole-file source is refetched once its copy is older

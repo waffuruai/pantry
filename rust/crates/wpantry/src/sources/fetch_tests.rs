@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use crate::sources::file::parse;
 use crate::sources::testing::cache;

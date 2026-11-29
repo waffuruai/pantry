@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use crate::checks::supply_chain::testing;
 use crate::checks::supply_chain::testing::CARGO_LOCK;

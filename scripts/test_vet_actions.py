@@ -1,3 +1,4 @@
+# See COPYRIGHT in the repository root.
 """vet_actions.py against made-up workflows and records, with the GitHub API faked:
 
     python3 -m unittest discover -s scripts

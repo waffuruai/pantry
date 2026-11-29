@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The application firewall: on, stealth mode, and logging.
 
 use super::read;

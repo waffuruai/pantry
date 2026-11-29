@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Scans at once on one cache: a scheduled scan beside one a person starts,
 //! or a program running several. The built binary runs with a temp HOME and
 //! cache, `--offline --no-input`, a repo locking one package and a folder of

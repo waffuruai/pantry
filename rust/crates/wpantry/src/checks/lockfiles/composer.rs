@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `composer.lock` → `Packagist`: `packages` and `packages-dev`. Packages
 //! installed from a `path` repository are local and skipped, as are branch
 //! versions (`dev-main`, `1.0.x-dev`). Versions are reported as Composer

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `scan --events`: the scan's progress as JSON Lines on stderr, for a
 //! caller that runs the scanner as a child process (a script, a CI
 //! wrapper, an editor, a dashboard) and wants to follow a scan while it

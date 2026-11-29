@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! MCP servers the repos start through a package runner: pinned ones are
 //! checked like any package, unpinned ones warn.
 

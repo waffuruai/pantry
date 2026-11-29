@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 
 /// Mark a file a program, as an installed `brew` is.

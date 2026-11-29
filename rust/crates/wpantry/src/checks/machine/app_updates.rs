@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Apps and browsers behind their latest release: apps against their
 //! Homebrew cask and the Electron they bundle, browsers against their
 //! vendor's release feed. On Linux only browsers are read (`browsers`):

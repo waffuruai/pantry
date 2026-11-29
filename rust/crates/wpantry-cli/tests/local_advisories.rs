@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Advisories on this machine: a folder of OSV records as a source of the
 //! person's own (`kind = "advisories"`, `format = "osv-dir"`;
 //! specs/design/sources-file.md), from the outside. The built binary runs

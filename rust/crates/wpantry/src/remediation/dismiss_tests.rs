@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `wpantry ignore` as a library call: a real repo scan, the command, and
 //! the next scan, over a temp cache, a temp home and a temp config folder.
 //! Risks and oracles, per test: a rule that doesn't leave the finding out

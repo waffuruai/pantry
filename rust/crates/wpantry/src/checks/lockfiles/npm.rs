@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `package-lock.json` (and `npm-shrinkwrap.json`) → `npm`. v2 and v3 list
 //! `packages` by install path; the name is the last `node_modules/` segment
 //! (or the entry's own `name`, for aliases); links and workspace sources

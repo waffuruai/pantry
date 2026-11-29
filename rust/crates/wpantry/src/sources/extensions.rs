@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Editor extensions: the lists VS Code itself downloads (malicious and
 //! deprecated ids), and the latest versions from Microsoft's marketplace or
 //! Open VSX.

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Privilege escalation and persistence: a download piped into a shell,
 //! setuid bits, sudoers, ssh keys, launch daemons and agents, cron jobs,
 //! services, run keys and scheduled tasks, SIP and Gatekeeper off, and

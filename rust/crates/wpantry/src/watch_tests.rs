@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use crate::finding::Finding;
 use crate::utils::net::Fake;

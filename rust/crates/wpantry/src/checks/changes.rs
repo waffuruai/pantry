@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `scan project --changes`: only what a commit or a pull request adds.
 //!
 //! The files a change adds, copies, modifies, renames or retypes are read

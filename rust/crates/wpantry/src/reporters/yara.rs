@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! YARA: a rule as text. `rules gen` hands its draft here
 //! ([`wpantry_yara::generate::Draft`]); the text is what a person reviews
 //! and what the compiler must accept in strict mode.

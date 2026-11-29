@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The repos a scan covers: every git checkout found by a bounded walk of
 //! $HOME (or of each `--path`), their lockfiles, the container images their
 //! Dockerfiles and compose files name, and the dependencies that run code

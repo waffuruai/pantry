@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 #[cfg(unix)]
 use crate::checks::Options;

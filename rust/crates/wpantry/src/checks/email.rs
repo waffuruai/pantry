@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Opt-in: is the developer's email in known breach data?
 //!
 //! This is the one check that sends personal data off the machine, so it

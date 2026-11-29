@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 
 // composer/semver tests/VersionParserTest.php (MIT):

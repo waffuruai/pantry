@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The JSON report: the contract's envelope, schema 1
 //! (`specs/cli-contract.md`), and with `--history` the logs under `history`.
 

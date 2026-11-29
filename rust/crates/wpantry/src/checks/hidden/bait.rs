@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Identifiers written to bait a model into calling them. The terms are
 //! data: `assets/defaults/bait.toml`.
 

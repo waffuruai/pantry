@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Office Open XML (`.docx`, `.xlsx`, `.pptx` and their macro-enabled and
 //! template siblings) and OpenDocument: a zip whose table of contents and a
 //! few small parts say what the document carries. Macros in a format meant

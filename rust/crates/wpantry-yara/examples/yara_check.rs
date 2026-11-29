@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Compile a rules file and report what didn't compile; optionally scan files
 //! with it and print `rule path` per match, the way `yara -r` does, so the
 //! output can be compared with the reference implementation.

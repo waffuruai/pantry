@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 
 fn double(_: &FnCtx, args: &[Value]) -> Value {

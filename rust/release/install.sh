@@ -1,4 +1,5 @@
 #!/bin/sh
+# See COPYRIGHT in the repository root.
 #
 # Install wpantry (Pantry): download the release binary for this computer,
 # verify it, and put it on PATH.

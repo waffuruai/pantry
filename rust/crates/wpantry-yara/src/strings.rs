@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! A rule's strings compiled to the variants the scanner looks for, each with
 //! its atoms.
 //!

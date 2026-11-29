@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use crate::checks::machine::any::persistence::inventory_in;
 use crate::checks::machine::testing::{roots, write};

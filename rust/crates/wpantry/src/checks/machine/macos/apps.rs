@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Settings inside Apple's own apps: Terminal's Secure Keyboard Entry and
 //! Safari opening downloads on its own.
 

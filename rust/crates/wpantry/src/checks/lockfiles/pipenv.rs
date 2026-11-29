@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `Pipfile.lock` → `PyPI`: the `default` and `develop` sections. Entries
 //! pinned `==version` count; git, path and editable entries have no
 //! version and are skipped. Names are normalized (PEP 503).

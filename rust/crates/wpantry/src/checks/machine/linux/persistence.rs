@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Linux's own place to persist, beside the units, cron, at and startup
 //! files every OS shares ([`crate::checks::machine::any::persistence`]):
 //! `/etc/ld.so.preload`.

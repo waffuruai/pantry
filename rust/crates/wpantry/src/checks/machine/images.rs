@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Container images (F12): `docker|podman create` then `export` to a temp
 //! directory, read by the same extractors as the machine and the repos (the
 //! OS package database, and the lockfiles shipped in the image). There is

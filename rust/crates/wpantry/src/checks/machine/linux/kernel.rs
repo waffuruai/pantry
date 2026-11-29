@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The running kernel against CVE-2026-98432, and the stopgap that drops
 //! inbound TCP with IP options.
 

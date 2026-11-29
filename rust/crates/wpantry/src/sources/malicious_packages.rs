@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The OpenSSF malicious-packages index: a blob-less clone of
 //! github.com/ossf/malicious-packages beside the cache, kept current with
 //! `git fetch`, its report paths (osv/malicious/<ecosystem>/<package>/MAL-….json)

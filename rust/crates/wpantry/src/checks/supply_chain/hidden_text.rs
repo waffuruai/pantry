@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Text in the repos that reads one way and runs another, found by
 //! [`crate::checks::hidden`].
 

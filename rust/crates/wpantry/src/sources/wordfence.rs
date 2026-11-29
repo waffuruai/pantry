@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Wordfence Intelligence's vulnerability feed (v3, `production`): every
 //! known vulnerability in WordPress core, plugins and themes, keyed by
 //! slug, with the affected ranges and patched versions. OSV has no

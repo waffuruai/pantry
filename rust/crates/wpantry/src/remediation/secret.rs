@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `wpantry fix secret <id>`: take a committed secret out of a repo's git
 //! history, a step at a time, with a person at the terminal. The secret
 //! itself never reaches a report, a log or an argument: it is typed with

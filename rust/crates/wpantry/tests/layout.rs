@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The library's tree says what the code does (`specs/design/source-layout.md`):
 //! the five folders, and only the core files beside them, each with its
 //! tests in a sibling `<name>_tests.rs`.

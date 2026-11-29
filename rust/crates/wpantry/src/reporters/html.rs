@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The standalone HTML report: one page, offline, the scan's findings, its
 //! scope, the update plan and the history, rendered in the browser from a
 //! bundle embedded in the page.

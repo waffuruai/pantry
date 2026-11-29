@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use crate::{Compiler, ScanOptions, Syntax};
 
 /// A 64-bit little-endian executable: one load segment, a dynamic

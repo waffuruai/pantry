@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! What pantry knows about each package ecosystem, in one table
 //! ([`ECOSYSTEMS`]): OSV's name for it, how its versions order, and what
 //! deps.dev and the OpenSSF malicious-packages index call it. Lockfiles

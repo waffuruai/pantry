@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! A finding: one thing a scan found, as the report, the cache and the
 //! fixes see it.
 

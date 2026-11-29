@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use crate::checks::Options;
 use crate::checks::files::roots::set_test_system;

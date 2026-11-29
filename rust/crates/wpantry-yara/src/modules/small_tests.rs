@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use crate::{Compiler, ScanOptions, Syntax};
 
 fn holds(src: &str) -> bool {

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `wpantry watch`: the advisories the last scan found with no fix
 //! released, asked about again now, bypassing the daily cache, so the hour
 //! a fix lands you hear about it. The items come from the cache's own

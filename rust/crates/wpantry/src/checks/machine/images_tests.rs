@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::testing::{header, tar};
 use super::*;
 

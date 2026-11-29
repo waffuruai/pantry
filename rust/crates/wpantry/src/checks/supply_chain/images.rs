@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The container images behind running containers and the ones the repos
 //! build from or run, read through the local engine
 //! ([`crate::checks::machine::images`]).

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `wpantry recheck ID --from-scan N`: is one finding of the latest scan
 //! still there? It looks at the machine for that one component, at the
 //! place the scan found it, with the functions the scan's own checks use,

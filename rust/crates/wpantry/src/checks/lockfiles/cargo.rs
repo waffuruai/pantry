@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! `Cargo.lock` v1–v4 → `crates.io`. Only packages from the crates.io index
 //! count: workspace members (no `source`), `path` and `git` packages and
 //! other registries have no crates.io advisories to match.

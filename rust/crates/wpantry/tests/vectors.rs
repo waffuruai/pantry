@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Comparator vectors too long to keep inline (F10).
 
 use std::cmp::Ordering;

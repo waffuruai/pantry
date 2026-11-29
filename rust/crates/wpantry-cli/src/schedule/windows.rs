@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Per-user, least-privilege Windows Task Scheduler job.
 
 use super::{Every, Run, xml_escape};

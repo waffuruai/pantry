@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Known malicious packages: a package whose name is in the OpenSSF index
 //! ([`crate::sources::malicious_packages`]) has just its reports fetched, to
 //! check whether the version here is affected. This is what catches packages

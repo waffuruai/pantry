@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Conditions end to end: compile a rule, scan some bytes, see whether it hit.
 
 use crate::{Compiler, ScanOptions, Syntax};

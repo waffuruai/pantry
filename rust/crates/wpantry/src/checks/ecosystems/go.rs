@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Go module versions, as `golang.org/x/mod/semver.Compare` orders them:
 //! semver with shorthands (v1, v1.2), pseudo-versions as pre-releases,
 //! `+incompatible` as ignored build metadata, and every invalid version

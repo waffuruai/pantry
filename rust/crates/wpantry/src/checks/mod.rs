@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The scan: gather the inventory, ask each source only about what is here,
 //! and turn the answers into findings. Areas live in [`machine`] and
 //! [`supply_chain`]; the CLI prints the findings and the update plan.

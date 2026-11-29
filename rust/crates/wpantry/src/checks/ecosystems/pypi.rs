@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! PEP 440 version ordering for PyPI, as `packaging.version.Version` sorts:
 //! epoch, release (trailing zeros ignored), pre-release, post-release,
 //! development release, then the local label. Normalisation follows the

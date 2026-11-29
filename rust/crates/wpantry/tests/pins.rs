@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! S1: every dependency is pinned `=x.y.z`, from the PRD's allowlist only,
 //! and the toolchain is exact.
 

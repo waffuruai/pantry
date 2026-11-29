@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The ssh server: no root login, keys only.
 
 use super::{ETC, text};

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! periodic's scripts and emond's rules.
 
 use crate::checks::machine::any::persistence::{Inventory, Roots, Source, entries, file_item};

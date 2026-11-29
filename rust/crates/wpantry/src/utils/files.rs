@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Files and paths: `$HOME` (and a temporary one for tests), reading a
 //! file with a size cap, globs, `realpath`, a fingerprint of a set of
 //! files, and who vouches for a binary by where it lives.

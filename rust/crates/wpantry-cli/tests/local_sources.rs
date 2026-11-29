@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Sources on this machine (`path = "..."`) and `--add-sources FILE`
 //! (specs/design/sources-file.md, specs/cli-contract.md), from the outside:
 //! the built binary with a temp HOME and cache, `--offline --no-input`, so

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Just enough ASN.1 DER to read Authenticode: elements, OIDs, X.509 names
 //! (in OpenSSL's one-line form, as YARA prints them), integers and times.
 

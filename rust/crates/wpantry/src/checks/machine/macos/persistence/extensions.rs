@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Plugin bundles and system extensions the system loads.
 
 use crate::checks::machine::any::persistence::{Inventory, Item, Roots, Source, entries, file_item};

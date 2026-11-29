@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Secrets committed to the scanned repos' history, found with Pantry's own
 //! scanner ([`crate::checks::secrets`]: betterleaks' rules on `wpantry-yara`).
 //!

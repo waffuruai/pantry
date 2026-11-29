@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! CSV: the latest findings, one row per finding with its aliases and
 //! link, or with `--history` the exposure log, one row per exposure.
 

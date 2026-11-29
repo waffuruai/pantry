@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! CVE records by vendor and product, from CIRCL's Vulnerability-Lookup
 //! (`vulnerability.circl.lu`): the CVE Program's records (CVE JSON 5) as
 //! their publishers wrote them, indexed by the `vendor` and `product` of

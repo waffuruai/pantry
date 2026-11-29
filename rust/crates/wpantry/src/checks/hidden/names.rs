@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! File names that hide what a file is: an executable dressed as a
 //! document.
 

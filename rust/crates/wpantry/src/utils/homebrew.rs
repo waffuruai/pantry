@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Homebrew's prefix and its installed casks, read without starting brew
 //! where the Caskroom says.
 

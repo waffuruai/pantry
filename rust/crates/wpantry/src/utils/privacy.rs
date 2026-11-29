@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! The folders an unattended scan (`--no-personal-files`) never opens.
 //!
 //! On macOS, listing or opening anything inside `~/Documents`, `~/Desktop`

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Checks for this machine: tools, runtimes and their packages, apps and
 //! browsers, OS updates and OS packages, Homebrew formulae, and the
 //! certificate authorities it trusts.

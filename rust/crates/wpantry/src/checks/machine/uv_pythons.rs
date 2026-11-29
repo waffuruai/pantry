@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! What the installed uv can install, so `uv python upgrade` is offered
 //! unattended only when it would change something.
 //!

@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Windows' installed programs: the entries "Installed apps" (Programs and
 //! Features) lists, read from the registry's Uninstall keys with
 //! `reg query`, read only. Each entry's DisplayName, DisplayVersion and

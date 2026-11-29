@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use std::collections::HashMap;
 use wpantry_yara::generate::{Describe, generate};

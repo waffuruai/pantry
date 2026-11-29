@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! A PE's resource tree (type, name, language) and its version information.
 
 use crate::modules::{u16le, u32le};

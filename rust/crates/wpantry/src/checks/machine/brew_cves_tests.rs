@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use crate::checks::machine::testing;
 use crate::sources::homebrew_advisories::tests::brew_record;

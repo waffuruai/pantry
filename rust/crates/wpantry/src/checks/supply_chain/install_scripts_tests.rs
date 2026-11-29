@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 // For the one unix-only test, which fakes npm with a shell script.
 #[cfg(unix)]

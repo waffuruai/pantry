@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::super::{Kind, ids, scan_text};
 
 const ATTACKER: &str = "0xD62Eb957610d49f77cFce8bCc9827b5428D790E6";

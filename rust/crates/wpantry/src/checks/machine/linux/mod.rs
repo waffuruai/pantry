@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! Linux: the CIS Distribution Independent Linux items a user can read.
 //! Files are read directly where a command would need root.
 //!

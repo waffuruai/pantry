@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use wpantry::utils::net::{Fake, Response};
 use wpantry::utils::temp::TempDir;

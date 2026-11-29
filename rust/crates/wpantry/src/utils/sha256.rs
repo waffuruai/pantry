@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 //! SHA-256 (FIPS 180-4), in tree rather than a crate (see the PRD's decision
 //! log). Used for cache fingerprints, never for anything secret.
 

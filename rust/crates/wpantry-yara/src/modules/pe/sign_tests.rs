@@ -1,3 +1,4 @@
+// See COPYRIGHT in the repository root.
 use super::*;
 use crate::modules::pe::der::tests::{enc, oid_bytes};
 

@@ -1,4 +1,5 @@
 #!/bin/sh
+# See COPYRIGHT in the repository root.
 #
 # install.sh against a fake release on disk (WPANTRY_DOWNLOAD_BASE=file://…),
 # with PATH cut down to the tools it needs, so a runner's own gh, cosign or

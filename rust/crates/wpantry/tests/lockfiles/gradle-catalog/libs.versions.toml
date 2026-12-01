@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 [versions]
 jackson = "2.9.8"
 kotlin = "2.0.21"

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # Dependency and action bumps as pull requests, weekly. Every crate is pinned
 # `=x.y.z` and every action by commit, so a bump is a reviewed PR here, never
 # a floating range.

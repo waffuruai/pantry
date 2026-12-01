@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # cargo deny (docs/internal/dependencies.md): advisories, sources and licenses, for the targets we
 # ship. Run from rust/: `cargo deny --locked check`. Failing blocks the merge.
 

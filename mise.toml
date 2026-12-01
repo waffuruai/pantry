@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # Development toolchain, pinned, and the tasks that use it. `mise bootstrap` installs all of it
 # (checksummed, through mise's aqua registry or against GitHub's release digest) and runs the `bootstrap` task; `mise run test` runs the
 # suites; `mise tasks ls` lists the rest. CI installs the same pins with jdx/mise-action and runs the

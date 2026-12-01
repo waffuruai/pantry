@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 name: CI
 
 # wpantry's build, tests and supply-chain gates and the CLI contract suite

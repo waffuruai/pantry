@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # What a chat template may contain without a warning, read by the AI model
 # check (src/checks/models/template.rs). Add a row to allow more; no code
 # changes. Kept short on purpose: each entry is one a real, mainstream

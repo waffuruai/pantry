@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 [package]
 name = "wpantry"
 description = "Finds vulnerabilities that apply on your computer (library)"

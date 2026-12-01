@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # What to do about an advisory that has no fix released for the package yet,
 # by id. Pantry prints the text as the step for an unfixed Critical, High or
 # exploited-in-the-wild finding; without an entry it says to watch for the

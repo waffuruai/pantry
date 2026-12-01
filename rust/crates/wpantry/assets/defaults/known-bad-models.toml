@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # Known-bad AI models: Pantry's default list, matched offline against the
 # model files a scan reads. Each list's level is fixed:
 #   repos   fail  a Hugging Face repo id (org/name) that published a malicious

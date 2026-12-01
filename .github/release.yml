@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # Release-notes auto-generation config consumed by `gh release create
 # --generate-notes` (and the GitHub UI). Categorizes merged PRs by label.
 # Add the relevant label to a PR before merging to slot it into a section.

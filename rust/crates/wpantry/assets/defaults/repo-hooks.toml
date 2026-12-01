@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # Indicators of repos armed to run code when opened or installed: Pantry's
 # default, replaced by `--repo-hooks FILE`. From JFrog Security Research,
 # "Beyond testmetest: 42 hijacked GitHub repositories", 2026-10-26.

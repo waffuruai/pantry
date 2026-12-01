@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # The exact toolchain every build uses (docs/internal/dependencies.md). Bump by PR.
 [toolchain]
 channel = "1.100.0"

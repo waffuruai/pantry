@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # npm packages whose install scripts are accepted: Pantry's default,
 # replaced by `--install-scripts FILE`. Any other dependency that runs code at
 # install time (npm's hasInstallScript, or a build a pnpm workspace allows)

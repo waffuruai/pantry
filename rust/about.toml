@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # cargo-about (docs/internal/dependencies.md): the crates compiled into the wpantry binary and their
 # licence texts, rendered with about.hbs into crates/wpantry-cli/THIRD-PARTY-NOTICES.txt by
 # `mise run notices`, which then appends the notices of what isn't a crate. CI fails when the

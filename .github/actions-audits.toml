@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # The GitHub Actions the workflows under .github/workflows/ use, each audited at the
 # exact commit it is pinned to: the record `mise run vet actions` checks (scripts/
 # vet_actions.py), as rust/supply-chain/audits.toml is for crates. An action not

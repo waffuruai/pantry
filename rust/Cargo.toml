@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # Pantry in Rust: docs/public/architecture.md. Every dependency is pinned `=x.y.z`, only from the
 # allowlist in docs/internal/dependencies.md.
 [workspace]

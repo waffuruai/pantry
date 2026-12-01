@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # Every outside source wpantry reads (specs/design/sources-file.md). The
 # hosts here are the only ones wpantry connects to: `net::HOSTS` is
 # compiled from this file's, and a test fails when they disagree.

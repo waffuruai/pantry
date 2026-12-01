@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Golden files (F4): each extractor against real lockfiles, with the
 //! expected packages taken from the tool that wrote them
 //! (tests/lockfiles/README.md).

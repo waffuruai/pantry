@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # Repo hooks you have read and accept, so they stop being reported. Nothing
 # is silenced: the report counts them ("repo hooks accepted by policy"), and
 # a hook whose command changes is reported again. Replaced by

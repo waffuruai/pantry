@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # wmerge rules for this repository. wmerge reads this file from `dev`, never
 # from a pull request. wmerge acts only with the writes listed in `apply`.
 

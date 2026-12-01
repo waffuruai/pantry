@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 name: Commit hygiene
 
 # No AI or bot attribution in what a merge would write (CONTRIBUTING.md, Commit

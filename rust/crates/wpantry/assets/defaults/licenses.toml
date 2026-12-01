@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # Licenses repo dependencies may use without review (SPDX ids): Pantry's
 # default, replaced by `--licenses FILE`. Any other license a dependency
 # declares warns; dependencies with no known license (unpublished workspace

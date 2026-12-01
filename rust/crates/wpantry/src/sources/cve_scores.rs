@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! CVSS scores for the CVEs whose advisories carry none. An app's or a
 //! language's advisory is often filed without a score (the Go project
 //! publishes none); the CVE itself usually has one. They are asked for in

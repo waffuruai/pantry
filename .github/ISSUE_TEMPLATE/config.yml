@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # Disables the "Open a blank issue" escape hatch so every issue
 # carries the structured metadata the template collects.
 blank_issues_enabled: false

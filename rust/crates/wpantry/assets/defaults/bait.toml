@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 # Words that have no business in a script's identifiers. The AI-BAIT check
 # (src/checks/hidden/bait.rs) flags identifiers of 12 or more characters
 # that carry two of `terms`, or one of `strong`; three such identifiers in

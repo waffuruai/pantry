@@ -187,3 +187,12 @@ path = "scripts/commit_hygiene.py"
 precedence = "aggregate"
 SPDX-FileCopyrightText = "Waffuru AI, Inc."
 SPDX-License-Identifier = "MIT"
+
+# cargo-vet rewrites its store in a canonical format without custom comments.
+[[annotations]]
+path = [
+    "rust/supply-chain/audits.toml",
+    "rust/supply-chain/config.toml",
+]
+SPDX-FileCopyrightText = "Waffuru AI, Inc."
+SPDX-License-Identifier = "MIT"

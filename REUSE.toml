@@ -178,3 +178,10 @@ path = [
     "scripts/yara-diff.sh",
 ]
 SPDX-FileCopyrightText = ["2026 Waffuru AI, Inc."]
+
+# Preserve the shared commit hygiene checker as distributed.
+[[annotations]]
+path = "scripts/commit_hygiene.py"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Waffuru AI, Inc."
+SPDX-License-Identifier = "MIT"

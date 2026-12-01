@@ -76,6 +76,7 @@ path = [
     "rust/crates/wpantry/src/checks/machine/macos/*.rs",
     "rust/crates/wpantry/src/checks/machine/macos/persistence/*.rs",
     "rust/crates/wpantry/src/checks/malware/*.rs",
+    "rust/crates/wpantry/src/checks/models/*.rs",
     "rust/crates/wpantry/src/checks/secrets/*.rs",
     "rust/crates/wpantry/src/checks/supply_chain/*.rs",
     "rust/crates/wpantry/src/checks/suspects/*.rs",

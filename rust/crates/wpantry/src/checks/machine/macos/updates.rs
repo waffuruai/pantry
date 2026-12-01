@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Software Update, the App Store, and XProtect's definitions.
 
 use super::read;

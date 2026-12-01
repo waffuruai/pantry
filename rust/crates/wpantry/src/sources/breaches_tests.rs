@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::*;
 use crate::utils::net::{Fake, Response};
 use serde_json::json;

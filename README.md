@@ -1,3 +1,4 @@
+<!-- SPDX-License-Identifier: MIT -->
 # Pantry
 
 Waffuru's vulnerability scanner for your computer and your code. It finds what actually applies to this machine, not everything that might. The command is `wpantry`.
@@ -96,5 +97,7 @@ Data it asks, each under its publisher's terms:
 Rust crates, pinned in [rust/Cargo.toml](rust/Cargo.toml) under their own permissive licenses: serde, serde_json, rusqlite (SQLite), ureq and rustls.
 
 ## License
+
+See [COPYRIGHT](COPYRIGHT) and [file-level copyright notices](REUSE.toml).
 
 [MIT](LICENSE). The licences and notices of everything third-party built into the binary travel with it: `wpantry licenses` prints them, and each release ships them as `THIRD-PARTY-NOTICES.txt`.

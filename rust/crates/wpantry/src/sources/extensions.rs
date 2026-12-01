@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Editor extensions: the lists VS Code itself downloads (malicious and
 //! deprecated ids), and the latest versions from Microsoft's marketplace or
 //! Open VSX.

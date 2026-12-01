@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Advisories on this machine: a folder of OSV records as a source of the
 //! person's own (`kind = "advisories"`, `format = "osv-dir"`;
 //! specs/design/sources-file.md), from the outside. The built binary runs

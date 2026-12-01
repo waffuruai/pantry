@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Folders of OSV records on this machine (`format = "osv-dir"`). The
 //! oracles are the rows the load leaves in `local_vulns` (by source and
 //! id), the counts and error `wpantry sources` shows, a count of folder

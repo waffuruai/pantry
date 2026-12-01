@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! .NET runtimes and SDKs, read from the install folders: one `dotnet` root
 //! holds every runtime and SDK installed side by side, as version folders
 //! under `shared/Microsoft.NETCore.App/`, `shared/Microsoft.AspNetCore.App/`

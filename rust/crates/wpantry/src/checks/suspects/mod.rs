@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Code that behaves like an attack: strings decoded at run time and fed
 //! to `eval`, payloads kept as arrays of numbers, hand-rolled decoders,
 //! privilege escalation and persistence in scripts, reads of credential

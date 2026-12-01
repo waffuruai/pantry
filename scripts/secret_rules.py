@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 """Vendor pantry-rules' secret rules into wpantry.
 
 rust/crates/wpantry/assets/secrets/rules.yar is compiled into wpantry, so the secret scan works

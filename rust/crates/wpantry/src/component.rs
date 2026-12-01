@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! What a scan finds to check: the [`Component`] every finder returns, and
 //! the [`Status`] line it reports progress on.
 

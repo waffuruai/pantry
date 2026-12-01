@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::{cwe_id, plain_id};
 
 /// Oracle: an id a report may show and link is short and plain.

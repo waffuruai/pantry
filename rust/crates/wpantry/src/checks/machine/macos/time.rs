@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! The clock: set automatically from a time server.
 
 use crate::checks::machine::settings::{Check, Outcome, Runner, Severity, admin};

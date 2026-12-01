@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Stopping a program and what it started. Every test tree hangs under a
 //! process this test started and the code under test is given only that
 //! process; the programs a test starts carry a marker nobody else's do (a

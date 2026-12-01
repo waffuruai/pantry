@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! `mix.lock` → `Hex`, read line by line. Each dependency is one line,
 //! `"app": {:hex, :package, "version", "hash", [build tools], [deps],
 //! "repo", "outer hash"},`. Only `:hex` tuples count, under the package

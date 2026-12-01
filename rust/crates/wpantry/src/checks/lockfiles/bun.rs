@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! `bun.lock` (Bun's text lockfile, JSONC) → `npm`. Comments and trailing
 //! commas are dropped before the JSON is read. Each `packages` entry is a
 //! tuple whose first element is `name@version`; workspace, file, link, git,

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Installed software against the CVE records its publishers filed
 //! ([`crate::sources::cve_records`]): desktop, server and industrial
 //! software no package ecosystem covers, so OSV has no advisory for it.

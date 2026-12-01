@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! `conan.lock` → `ConanCenter`. Conan 2 (lock version 0.5) lists
 //! references under `requires`, `build_requires` and `python_requires`;
 //! Conan 1 (0.4) under `graph_lock.nodes`, where the node with a `path` is

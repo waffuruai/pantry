@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Packages installed into this machine's runtimes, outside any project:
 //! every Python (with its pip packages), npm and global npm packages for
 //! every Node, `cargo install`s, pipx-installed tools and global Ruby gems.

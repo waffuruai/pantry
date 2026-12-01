@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::*;
 
 /// x/mod/semver's semver_test.go `tests`, in its order: each entry is

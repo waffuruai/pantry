@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Editing the ignore files for `wpantry ignore`: work out the narrowest
 //! rule the file format can say for one finding, append it to your file or
 //! a repo's `.pantryignore`, list what the files hold, and take a rule out

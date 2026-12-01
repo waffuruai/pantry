@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! macOS's own places to persist, beside the launch agents, cron, at and
 //! startup files every OS shares ([`crate::checks::machine::any::persistence`]):
 //! [`login_items`] apps carry, the plugin and system [`extensions`] the

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! `wpantry ignore add | list | remove`: dismiss a finding by writing the
 //! rule that leaves it out into your ignore file or a repo's
 //! `.pantryignore`, show what those files hold, and take a rule out again.

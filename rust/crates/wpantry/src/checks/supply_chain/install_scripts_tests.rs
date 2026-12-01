@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::*;
 // For the one unix-only test, which fakes npm with a shell script.
 #[cfg(unix)]

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! `deno.lock` v3–v5 → `npm`. v3 keeps npm packages under
 //! `packages.npm`, v4 and v5 under `npm`; each key is `name@version`,
 //! with peer dependencies after an underscore (`react-dom@18.2.0_react@18.2.0`).

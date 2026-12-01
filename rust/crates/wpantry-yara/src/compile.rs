@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Rules to a scannable [`Rules`]: strings to atoms, conditions to closures.
 //!
 //! Each condition is compiled once into a tree of boxed closures, each node

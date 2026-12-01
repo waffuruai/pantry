@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! The OpenSSF malicious-packages index: a blob-less clone of
 //! github.com/ossf/malicious-packages beside the cache, kept current with
 //! `git fetch`, its report paths (osv/malicious/<ecosystem>/<package>/MAL-….json)

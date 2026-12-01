@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! cron's tables and directories, and pending `at` jobs.
 
 use super::{Inventory, Item, Roots, Source, entries, file_item, injects_in};

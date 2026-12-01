@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Extensions of VS Code-family editors, and the npm packages they bundle.
 //!
 //! An editor counts only when it's installed: its leftover extensions on

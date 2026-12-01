@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! The subset of [Expr](https://expr-lang.org/) betterleaks' filter programs
 //! use, so a rule whose filter is a program (`filter_expr` meta) runs that
 //! program, as written, rather than a port of it: `let` bindings, `? :`,

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::*;
 use crate::pattern::{Syntax, parse_hex, parse_regex};
 

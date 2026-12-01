@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::*;
 
 const SERVER: &str = "package main\n\nimport (\n\t\"net\"\n\t\"net/http\"\n)\n\nfunc main() {\n\t// net.Listen in a comment doesn't count\n\tln, _ := net.Listen(\"tcp\", \":8080\")\n\thttp.Serve(ln, nil)\n}\n";

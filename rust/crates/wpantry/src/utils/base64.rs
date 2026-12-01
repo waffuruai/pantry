@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Standard base64 (RFC 4648, padded), in tree: the HTML report's fonts and
 //! deflated bundle ride in it, and PEM certificates carry it.
 //!

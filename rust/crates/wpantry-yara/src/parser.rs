@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Rules files to [`ast`](crate::ast): imports, rules, meta, strings and conditions.
 //!
 //! Conditions follow YARA's precedence, loosest first: `or`, `and`, `not` and

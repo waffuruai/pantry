@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Credential stores: ssh keys, cloud and registry logins, every
 //! browser's passwords, cookies and keys (Safari, the Chromium family and
 //! its keychain Safe Storage items, Firefox), password managers, the Linux

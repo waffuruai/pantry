@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::*;
 use std::collections::HashMap;
 use wpantry_yara::generate::{Describe, generate};

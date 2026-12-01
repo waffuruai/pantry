@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Authenticode signatures: the PKCS#7 blobs in a PE's security directory.
 //!
 //! Each signature (nested ones included) becomes one `pe.signatures[i]`

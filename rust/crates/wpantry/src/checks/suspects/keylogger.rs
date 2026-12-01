@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Keystroke capture: code that installs a global keyboard hook or reads
 //! raw key events. A macOS event tap on key-down, a Windows low-level
 //! keyboard hook, a polled key-state loop, the Linux raw input event

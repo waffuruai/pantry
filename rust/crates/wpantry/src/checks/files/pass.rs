@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! The pass: every content check over every root it is given, each file
 //! stat once and read once, the checks' per-file steps side by side.
 

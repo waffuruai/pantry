@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! WordPress sites in the scanned repos: core, plugins and themes, read as
 //! WordPress itself reads them, and checked against Wordfence
 //! Intelligence ([`crate::sources::wordfence`]) when the user has a key.

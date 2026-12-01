@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 // Run from any directory: node rust/crates/wpantry/assets/report/test-viewer.cjs
 // Renders the viewer in a fake DOM: the structure of the page for a scan of
 // every kind, escaping, imports, the print document and the all-clear state.

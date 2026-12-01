@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! .NET projects without a lock → `NuGet`: `*.csproj`, `*.fsproj` and
 //! `*.vbproj` `PackageReference` items, and `packages.config`. Lock files
 //! are opt-in in .NET, so most projects have none; a sibling

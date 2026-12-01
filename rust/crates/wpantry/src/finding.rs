@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! A finding: one thing a scan found, as the report, the cache and the
 //! fixes see it.
 

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Opt-in: is the developer's email in known breach data?
 //!
 //! This is the one check that sends personal data off the machine, so it

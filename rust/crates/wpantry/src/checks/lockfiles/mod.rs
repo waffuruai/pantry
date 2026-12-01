@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Lockfile extractors (F4): the (ecosystem, name, version) of every
 //! dependency a lockfile pins. They never execute or resolve anything, read
 //! line by line where the format allows (P5), and refuse files and lines

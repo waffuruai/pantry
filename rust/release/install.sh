@@ -1,4 +1,6 @@
 #!/bin/sh
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 #
 # Install wpantry (Pantry): download the release binary for this computer,
 # verify it, and put it on PATH.

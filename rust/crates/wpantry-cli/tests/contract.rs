@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! The CLI contract (specs/cli-contract.md), tested from the outside: run the
 //! built binary with a temp HOME and cache, offline, and check only its
 //! stdout, stderr, exit codes and cache file. Every implementation must pass

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! wpantry: inventory this machine and its git repos, check only what is
 //! installed or locked against OSV.dev, CISA KEV and endoflife.date, and
 //! cache the answers in a local SQLite database whose schema the CLI contract

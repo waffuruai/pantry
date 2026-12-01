@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! `wpantry update`: is there a newer release, and install it after a yes.
 //! The download is verified before anything is replaced (see
 //! `wpantry::selfinstall`); an install mise, cargo or Homebrew made is

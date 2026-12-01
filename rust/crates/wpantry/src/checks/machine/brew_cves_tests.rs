@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::*;
 use crate::checks::machine::testing;
 use crate::sources::homebrew_advisories::tests::brew_record;

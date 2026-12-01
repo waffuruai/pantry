@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! The indicator store: every hash, host, IP address and URL the indicator
 //! lists name ([`crate::sources::indicator_lists`]), each with what it is
 //! and where it came from, looked up by key in constant time. A file is

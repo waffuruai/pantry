@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! A rule's strings compiled to the variants the scanner looks for, each with
 //! its atoms.
 //!

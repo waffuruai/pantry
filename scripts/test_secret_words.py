@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 """secret_words.py on a small stand-in for web2:
 
     python3 -m unittest discover -s scripts

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! The top of `~/Downloads`, `~/Desktop` and `~/Documents`: the documents
 //! and images people are sent, read for the shapes malware takes, and ClamAV
 //! over the same files.

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::*;
 use crate::checks::machine::any::persistence::{inventory_in, programs};
 use crate::checks::machine::testing::{roots, write};

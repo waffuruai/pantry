@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 """Vet the GitHub Actions the workflows use, the way cargo vet vets crates.
 
 Every `uses:` in .github/workflows/ must pin an action by commit, name its

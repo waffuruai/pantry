@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! One file as every check sees it: its path, what `stat` says, and its
 //! first bytes or its contents, each read at most once however many checks
 //! ask.

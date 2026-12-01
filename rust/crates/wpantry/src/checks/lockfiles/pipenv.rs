@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! `Pipfile.lock` → `PyPI`: the `default` and `develop` sections. Entries
 //! pinned `==version` count; git, path and editable entries have no
 //! version and are skipped. Names are normalized (PEP 503).

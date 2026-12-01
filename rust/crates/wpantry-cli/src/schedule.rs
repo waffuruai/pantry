@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! `wpantry schedule`: a `sync` and `scan` once a day (or an hour, week,
 //! month, quarter or year, each at the start of the period) run by
 //! the user's own scheduler, launchd on macOS, a systemd user timer on

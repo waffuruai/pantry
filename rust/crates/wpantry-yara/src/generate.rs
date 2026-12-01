@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! YARA rules generated from samples, after yarGen's approach (ideas only):
 //! pull the strings and code snippets out of the samples, drop the ones
 //! known-good software also has, score the rest, and put the best into a

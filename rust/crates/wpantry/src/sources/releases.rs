@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Release feeds: the Homebrew cask catalog, Chrome's and Firefox's
 //! release histories, PostgreSQL's security table and GitHub's latest
 //! releases. Each is cached and refetched only when stale; one that can't be

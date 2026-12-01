@@ -56,4 +56,4 @@ license = "MIT"
 
 [[wpantry.clarify.files]]
 path = "LICENSE"
-checksum = "7f78975bfef0cc633d6643a309752f88eb9077b2365c623253155997d81b8e30"
+checksum = "18c4eeb88ec94ed3e8222f4d5b556736a69e6ad16649b0d995535ea1d504197f"

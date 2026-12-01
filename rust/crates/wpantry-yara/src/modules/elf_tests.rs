@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use crate::{Compiler, ScanOptions, Syntax};
 
 /// A 64-bit little-endian executable: one load segment, a dynamic

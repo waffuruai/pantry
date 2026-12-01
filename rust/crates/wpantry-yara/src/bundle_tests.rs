@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use crate::{Compiler, ScanOptions, Syntax};
 
 /// Rules that use every kind of string, modifier and condition the format

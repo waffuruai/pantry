@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Whether a candidate secret reads as text rather than a key: betterleaks
 //! asks a tokenizer (cl100k: text compresses to few tokens), Pantry asks two
 //! plainer questions, which on the corpora we measured drop what betterleaks'

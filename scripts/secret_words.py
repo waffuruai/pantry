@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: Waffuru AI, Inc.
+# SPDX-License-Identifier: MIT
 """Build the word list the secret scan's readable-text check uses.
 
 rust/crates/wpantry/assets/secrets/words.txt.gz is compiled into wpantry: lowercase words of 5 to

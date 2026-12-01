@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Checks on each persisted program: who signed it, its quarantine
 //! attribute, and whether it runs from a temporary or hidden place.
 

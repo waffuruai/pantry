@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! The folders an unattended scan (`--no-personal-files`) never opens.
 //!
 //! On macOS, listing or opening anything inside `~/Documents`, `~/Desktop`

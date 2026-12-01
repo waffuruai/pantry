@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Linux package databases (F6) and the `os-release` → OSV ecosystem table
 //! (F7). dpkg reports source packages (`Source:`, with its own version when
 //! it names one), apk reports origins (`o:`), rpm reports names; that is how

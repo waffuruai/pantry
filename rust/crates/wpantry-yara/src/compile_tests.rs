@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Conditions end to end: compile a rule, scan some bytes, see whether it hit.
 
 use crate::{Compiler, ScanOptions, Syntax};
@@ -377,6 +379,10 @@ fn the_split_rules_are_versioned() {
     let to = uses + compile[uses..].find("\n}\n").unwrap();
     let mut h: u64 = 0xcbf2_9ce4_8422_2325;
     for text in [include_str!("classify.rs"), include_str!("parser.rs"), include_str!("lexer.rs"), &compile[from..to]] {
+        // The standard SPDX header does not change how existing rules split.
+        let text = text
+            .strip_prefix("// SPDX-FileCopyrightText: Waffuru AI, Inc.\n// SPDX-License-Identifier: MIT\n")
+            .unwrap_or(text);
         for b in text.bytes() {
             h = (h ^ b as u64).wrapping_mul(0x0100_0000_01b3);
         }

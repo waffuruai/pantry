@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! The byte-pattern tree hex strings and regular expressions both parse to.
 //!
 //! Every position a pattern can match is a [`ByteSet`]: a literal is a set of

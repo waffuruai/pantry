@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! FileVault.
 
 use crate::checks::machine::settings::{Check, Outcome, Runner, Severity, admin};

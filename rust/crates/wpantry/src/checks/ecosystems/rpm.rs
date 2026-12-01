@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! RPM version ordering for openSUSE and SUSE: [epoch:]version[-release],
 //! epoch first, then `rpmvercmp` on version and release (alternating alpha
 //! and numeric segments, numbers newer than letters, `~` before everything

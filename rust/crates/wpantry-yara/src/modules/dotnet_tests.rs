@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use crate::{Compiler, ScanOptions, Syntax};
 
 /// A PE32 with one section holding a CLI header and a metadata root with

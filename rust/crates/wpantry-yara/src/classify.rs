@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! What a rule is for: the operating system its targets run on and the kind
 //! of threat it names, so a scan can use only this machine's rules by
 //! default and a report can weigh a hit.

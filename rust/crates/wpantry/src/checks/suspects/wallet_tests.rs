@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::super::{Kind, ids, scan_text};
 
 const DAPP: &str = "import { ethers } from 'ethers';\nconst sig = await signer.signTypedData(domain, types, value);\n";

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! YARA's `hash` module, and the digests themselves (MD5, SHA-1, SHA-256,
 //! CRC-32), written here so the engine has no dependencies. `pe.imphash` and
 //! the signature thumbprints use them too.

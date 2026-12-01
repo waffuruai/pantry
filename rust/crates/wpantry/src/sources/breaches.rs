@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Breach lookups for an email address: Have I Been Pwned when
 //! HIBP_API_KEY is set (its email lookup is paid), otherwise XposedOrNot's
 //! free lookup. Answers are cached for a week; only the address is sent.

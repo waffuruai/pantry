@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! YARA's `elf` module: the header, sections, segments, dynamic entries and
 //! symbols of an ELF file, 32- or 64-bit, either byte order.
 

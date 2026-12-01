@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! The files the content checks read: malware, suspect code, hidden text,
 //! documents. One walk lists each root, and each file is one [`FileView`]:
 //! stat once, open once, whichever checks want it.

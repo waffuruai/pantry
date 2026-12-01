@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! What the Mac offers the network or people nearby: Remote Login, Screen
 //! and File Sharing, Remote Apple Events and Management, Internet,
 //! Printer and Bluetooth Sharing, and AirDrop.

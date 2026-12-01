@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! A clipper: code that reads the clipboard, recognises a wallet address
 //! in it and writes its own back, so the address a person pastes isn't
 //! the one they copied. The shape is the same in every language it is

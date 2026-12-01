@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Running one unattended fix command, and saying why it failed: its exit
 //! code and the end of what it wrote to stderr, bounded, with the home
 //! directory shortened to `~`.

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::dns::{NE_DOH, SCUTIL_PLAIN};
 use super::*;
 use crate::checks::machine::settings::Status;

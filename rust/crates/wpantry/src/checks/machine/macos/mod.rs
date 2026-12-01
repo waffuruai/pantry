@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! macOS: the CIS Apple macOS Benchmark items an unprivileged process can
 //! read. `sudo` steps are printed, never run.
 //!

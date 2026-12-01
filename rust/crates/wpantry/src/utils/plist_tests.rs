@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::*;
 
 const XML: &str = r#"<?xml version="1.0" encoding="UTF-8"?>

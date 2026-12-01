@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! A whole repo scan against a recording fake network: lockfile → OSV
 //! querybatch → records → findings, with KEV marks and alias grouping.
 

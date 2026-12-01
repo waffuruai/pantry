@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! The secret rules: YARA files (pantry-rules' `rules/any/secret/`, compiled
 //! in from `assets/secrets/rules.yar`) whose `$secret` regex finds a candidate
 //! and whose meta says what betterleaks' filters said. The meta keys are

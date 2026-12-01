@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Text addressed to an AI agent: an instruction that names an agent, wants
 //! it to act, and is not quoted, in prose, markup or a comment.
 

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! endoflife.date: each product's release cycles and when each one's
 //! support ends, fetched side by side and cached.
 

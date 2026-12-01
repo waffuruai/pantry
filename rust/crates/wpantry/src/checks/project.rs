@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! `scan project`: the runtimes one project runs on, and only those.
 //!
 //! A machine scan checks every runtime installed, active or not. A project

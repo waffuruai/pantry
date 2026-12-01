@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Fixing what a scan found: the update plan (what `wpantry fix` runs
 //! unattended, what needs a person, what is optional) as numbered steps,
 //! and running the unattended ones, each bounded by a timeout and never

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Disk encryption (LUKS).
 
 use crate::checks::machine::settings::{Check, Outcome, Runner, Severity, admin};

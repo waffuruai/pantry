@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Launch agents and daemons (macOS), systemd units and autostart entries (Linux).
 
 use super::{INJECT, Inventory, Item, Roots, Source, entries, injects_in};

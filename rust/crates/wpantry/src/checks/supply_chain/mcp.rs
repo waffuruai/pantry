@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! MCP servers the repos start through a package runner: pinned ones are
 //! checked like any package, unpinned ones warn.
 

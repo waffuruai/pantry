@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Dependency licenses (`--licenses`): each locked package's
 //! declared licenses, judged against an allowlist of SPDX ids. A package
 //! passes when its license expression can be satisfied with allowed ids

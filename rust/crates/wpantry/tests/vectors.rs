@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Comparator vectors too long to keep inline (F10).
 
 use std::cmp::Ordering;

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! A backtracking matcher over [`Node`] trees, forwards or backwards.
 //!
 //! Strings are found from an atom outwards, as YARA does: the part of a

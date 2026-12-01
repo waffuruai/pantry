@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Commit messages carrying hidden text.
 
 use crate::checks::hidden::instructions::{Mode, first_agent_instruction};

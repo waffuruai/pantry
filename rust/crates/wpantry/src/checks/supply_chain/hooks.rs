@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Code a repo runs the moment it is opened, installed or built, without
 //! anyone reading it: agent hooks (`.claude/settings.json`,
 //! `.gemini/settings.json`), MCP servers that run a file in the repo,

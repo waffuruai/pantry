@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! `uv.lock` v1 → `PyPI`. Editable and virtual sources (the project and
 //! its workspace members) are skipped, but their `[package.metadata]`
 //! says what the project asks for: `requires-dist` names are direct runtime

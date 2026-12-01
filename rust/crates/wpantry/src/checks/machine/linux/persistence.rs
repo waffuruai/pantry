@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Linux's own place to persist, beside the units, cron, at and startup
 //! files every OS shares ([`crate::checks::machine::any::persistence`]):
 //! `/etc/ld.so.preload`.

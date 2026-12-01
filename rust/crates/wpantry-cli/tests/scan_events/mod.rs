@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! `scan --events` from the outside (specs/cli-contract.md, `scan
 //! --events`): the binary run on fixture folders in a temp HOME, offline,
 //! its stderr read as the event stream.

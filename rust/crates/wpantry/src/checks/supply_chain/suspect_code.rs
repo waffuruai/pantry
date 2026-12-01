@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Code that behaves like an attack, in the repos and in what is installed
 //! from elsewhere (editor extensions, agent plugins, browser extensions),
 //! judged by [`crate::checks::suspects`] and the suspect policy.

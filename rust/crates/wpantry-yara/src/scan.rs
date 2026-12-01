@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Scanning bytes with compiled [`Rules`].
 //!
 //! One pass of the atom table finds candidate positions; each candidate is

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! What the installed uv can install, so `uv python upgrade` is offered
 //! unattended only when it would change something.
 //!

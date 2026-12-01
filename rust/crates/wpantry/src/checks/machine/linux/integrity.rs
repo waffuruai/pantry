@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! What confines programs and keeps commands from being planted:
 //! AppArmor or SELinux, and world-writable directories on PATH.
 

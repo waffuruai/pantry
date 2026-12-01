@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! A file as betterleaks reads it: fragments of about [`READ`] bytes, each
 //! extended to a blank line when one comes within [`PEEK`] bytes, through a
 //! [`BUFFER`]-byte read buffer (Go's `bufio.Reader`, whose leftovers start

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::super::{Kind, ids, scan_text};
 
 const ATTACKER: &str = "0xD62Eb957610d49f77cFce8bCc9827b5428D790E6";

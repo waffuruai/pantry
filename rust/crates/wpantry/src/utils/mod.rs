@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! What every part of wpantry leans on and none of it owns: files and
 //! paths ([`files`]), running programs ([`process`]), the OS ([`os`]),
 //! threads ([`parallel`]), temporary directories ([`temp`]), Homebrew's

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! CSV: the latest findings, one row per finding with its aliases and
 //! link, or with `--history` the exposure log, one row per exposure.
 

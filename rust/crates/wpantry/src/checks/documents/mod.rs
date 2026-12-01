@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Documents and images read for the shapes document malware takes, without
 //! opening them: a PDF that runs JavaScript when opened or launches a
 //! program, an Office file carrying macros in a format that shouldn't,

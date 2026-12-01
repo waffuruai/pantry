@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! The running kernel against CVE-2026-98432, and the stopgap that drops
 //! inbound TCP with IP options.
 

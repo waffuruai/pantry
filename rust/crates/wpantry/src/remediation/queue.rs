@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! The findings as a work queue, for `wpantry fix list` and `wpantry fix
 //! next`: one item per finding that has a fix, in the order fixes go
 //! (failures first, then [`rank`]), each with its id, the plan step that

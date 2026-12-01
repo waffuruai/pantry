@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Homebrew's prefix and its installed casks, read without starting brew
 //! where the Caskroom says.
 

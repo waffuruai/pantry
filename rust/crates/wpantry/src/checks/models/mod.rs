@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! AI model files and chat templates, read for the shapes a poisoned model
 //! takes, without loading, running or rendering anything: a GGUF file that
 //! carries data after its last tensor (where no loader reads, and where a
@@ -152,6 +154,9 @@ pub mod ids {
         SSTI,
         HIDDEN,
         UNREADABLE,
+        OVERRIDE,
+        TAMPER,
+        ASSEMBLED,
     ];
 }
 

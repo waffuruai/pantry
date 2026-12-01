@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! The known-bad model list, bundled in
 //! `assets/defaults/known-bad-models.toml` and matched with no network. A
 //! row added there is matched without a code change. Each list has its

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! A tiny GGUF writer for the tests: built in code, no real model, no
 //! real template. Tensor data is a fixed byte pattern.
 

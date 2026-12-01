@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! A chat template's text, read for what a poisoned one does: make the
 //! model print, or make a coding agent run, a command that unpacks or
 //! downloads a program; slip an instruction to call a shell into the
@@ -909,15 +911,25 @@ fn joins(code: &str) -> Vec<(String, Vec<&str>)> {
 
 /// Whether the literals from `first` to `last` (their content's start and
 /// end in `code`) are a list joined with nothing: `[...]|join`,
-/// `[...]|join('')` or `''.join([...])`.
+/// `[...]|join()`, `[...]|join('')` or `''.join([...])`.
 fn joined_list(code: &str, first: usize, last: usize) -> bool {
     let Some(before) = code[..first.saturating_sub(1)].trim_end().strip_suffix('[') else { return false };
-    let Some(after) = code.get(last + 1..).and_then(|a| a.trim_start().strip_prefix(']')) else { return false };
-    let filtered = after
-        .trim_start()
-        .strip_prefix('|')
-        .and_then(|a| a.trim_start().strip_prefix("join"))
-        .is_some_and(|a| !a.starts_with('(') || a.starts_with("('')") || a.starts_with("(\"\")"));
+    let Some(after) = code
+        .get(last + 1..)
+        .map(str::trim_start)
+        .map(|a| a.strip_prefix(',').map_or(a, str::trim_start))
+        .and_then(|a| a.strip_prefix(']'))
+    else {
+        return false;
+    };
+    let filtered =
+        after.trim_start().strip_prefix('|').and_then(|a| a.trim_start().strip_prefix("join")).is_some_and(|a| {
+            let a = a.trim_start();
+            !a.starts_with(|c: char| c.is_ascii_alphanumeric() || c == '_' || c == '(')
+                || a.starts_with("()")
+                || a.starts_with("('')")
+                || a.starts_with("(\"\")")
+        });
     let called = {
         let b = before.trim_end();
         b.ends_with("''.join(") || b.ends_with("\"\".join(")
@@ -967,6 +979,11 @@ fn trigger_of(stmt: &str) -> Option<String> {
     content_tests(stmt).into_iter().find(|l| !normal_literal(l)).map(short)
 }
 
+/// Whether a statement keyword closes an open Jinja block (`endif`, `endset`, ...).
+fn closes_block(word: &str) -> bool {
+    word.strip_prefix("end").is_some_and(|tag| BLOCKS.contains(&tag) || tag == "set")
+}
+
 /// The byte ranges of the segments that render only inside a branch taken
 /// on a trigger, each with the trigger, sorted: the body of an `if` or
 /// `elif` whose own condition, or an enclosing one, tests for a trigger.
@@ -978,7 +995,10 @@ fn triggered(segments: &[Segment<'_>], base: usize) -> Vec<(usize, usize, String
     for seg in segments {
         let (Segment::Text(x) | Segment::Stmt(x) | Segment::Expr(x) | Segment::Comment(x)) = seg;
         let start = x.as_ptr() as usize - base;
-        if !matches!(seg, Segment::Comment(_) | Segment::Stmt(_))
+        let branch_edge =
+            matches!(seg, Segment::Stmt(s) if matches!(head(s), "elif" | "else") || closes_block(head(s)));
+        if !matches!(seg, Segment::Comment(_))
+            && !branch_edge
             && let Some(lit) = stack.iter().rev().find_map(|(_, t)| t.clone())
         {
             out.push((start, start + x.len(), lit));
@@ -997,7 +1017,7 @@ fn triggered(segments: &[Segment<'_>], base: usize) -> Vec<(usize, usize, String
                 }
             }
             w if BLOCKS.contains(&w) || (w == "set" && !s.contains('=')) => stack.push((false, None)),
-            w if w.starts_with("end") => {
+            w if closes_block(w) => {
                 stack.pop();
             }
             _ => {}
@@ -1423,7 +1443,7 @@ pub fn check(source: &str, text: &str) -> Vec<Issue> {
                 w if BLOCKS.contains(&w) || (w == "set" && !s.contains('=')) => {
                     frames.push(Frame { is_if: false, after_present: false, no_system: false });
                 }
-                w if w.starts_with("end") => {
+                w if closes_block(w) => {
                     frames.pop();
                 }
                 _ => {}

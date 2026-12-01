@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::*;
 use crate::checks::models::testing::{CHATML, TRIGGERED_DOWNLOAD, ids, laced, multibyte_everywhere};
 use std::path::PathBuf;

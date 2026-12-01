@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::*;
 use crate::checks::models::testing::Gguf;
 use crate::checks::models::{What, ids, scan_dir};

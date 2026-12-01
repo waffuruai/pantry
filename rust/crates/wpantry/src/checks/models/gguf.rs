@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! A GGUF file's structure, read by seeking and bounded everywhere: the
 //! header, the key-value metadata (only the chat templates, the alignment
 //! and the split count are kept; everything else, big vocabulary arrays
@@ -638,7 +640,7 @@ fn program_inside(b: &[u8]) -> Option<&'static str> {
         }
         if w.starts_with(b"MZ") && w.len() >= 0x40 {
             let lfanew = u32::from_le_bytes([w[0x3c], w[0x3d], w[0x3e], w[0x3f]]) as usize;
-            if w.get(lfanew..lfanew + 4) == Some(b"PE\0\0") {
+            if lfanew.checked_add(4).and_then(|end| w.get(lfanew..end)) == Some(b"PE\0\0") {
                 return Some("a Windows program (PE)");
             }
         }

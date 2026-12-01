@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! The findings: one per model file or template file with something to
 //! say, kind `model`, the component its hub repo id and file name when the
 //! store says them, else its path; the rest counted as checked. A hub

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 use super::*;
 use crate::checks::models::testing::{Gguf, Val};
 
@@ -53,6 +55,15 @@ fn results_round_trip_through_json() {
     assert_eq!(from_json(&serde_json::json!("x")), None);
     for l in [Level::Fail, Level::Unchecked, Level::Warn] {
         assert_eq!(Level::of(l.word()), Some(l));
+    }
+    let all = Some(FileResult {
+        what: What::Template,
+        issues: ids::ALL.iter().map(|id| Issue::new(id, Level::Warn, *id)).collect(),
+        split: 0,
+    });
+    assert_eq!(from_json(&to_json(&all)), Some(all), "every id in ids::ALL round-trips");
+    for id in [ids::OVERRIDE, ids::TAMPER, ids::ASSEMBLED] {
+        assert!(ids::ALL.contains(&id), "{id} in ids::ALL");
     }
 }
 

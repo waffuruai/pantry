@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Where this machine keeps models, and what each store says a file is.
 //!
 //! - **Hugging Face hub cache** (`HF_HUB_CACHE`, else `HF_HOME/hub`, else

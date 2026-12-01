@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: Waffuru AI, Inc.
+// SPDX-License-Identifier: MIT
 //! Chat templates that live outside a model file, read whole and checked
 //! with the same rules ([`super::template`]):
 //!

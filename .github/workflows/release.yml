@@ -284,7 +284,7 @@ jobs:
           path: dist
           merge-multiple: true
 
-      - uses: jdx/packslip@e0340e0c1d10c90a434de2b90f3a1ba345923564 # v1.11.4
+      - uses: jdx/packslip@a7e9e3f5f813570fac1f36705974c97199b21c0e # v1.13.0
         id: packslip
         with:
           artifacts: >-
